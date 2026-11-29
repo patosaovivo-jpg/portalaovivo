@@ -4138,58 +4138,7 @@
           "Seu evento pode chegar muito alem do publico presente."
         ]
       }
-    }
-  },
-  {
-    "titulo": "Homicídio Jovem morre após ser baleado pela Polícia Militar durante diligências sobre ocorrência de disparos de arma de fogo em festa Homem foi localizado em uma residência no bairro Amir Amaral e mor",
-    "link": "https://www.patrocinioonline.com.br/noticias/jovem-morre-apos-ser-baleado-pela-policia-militar-durante-diligencias-sobre-disparos-de-arma-de-fogo-em-festa",
-    "fonte": "Patrocinio Online",
-    "tema": "Local e Cidades",
-    "resumo": "PATROCÍNIO (MG) – Em continuidade às diligências para identificar e localizar o responsável pelos disparos de arma de fogo que deixaram duas pessoas feridas durante uma festa na madrugada deste sábado, no bairro Cruzeiro da Serra, em Patrocínio, a Polícia Militar realizou uma ação no bairro Amir Amaral, na noite deste sábado, 28/11, por volta das 19h50min, que terminou com a morte de Osmar Diego Oliveira Fonseca, conhecido pelo apelido de “Nena”, de 24 anos. LEIA AQUI\n\nNatural de Patrocínio, Osmar havia deixado recentemente o sistema prisional e tinha envolvimento em uma ocorrência de homicídio registrada no ano de 2020.\n\nSegundo informações da Polícia Militar, durante as buscas relacionadas à ocorrência, os militares conseguiram localizar o suspeito em uma residência no bairro Amir Amaral.\n\nAinda segundo a versão da PM, ao notar a presença das equipes policiais, o homem tentou escapar e entrou no banheiro do imóvel. Ele estava armado durante a abordagem. Na sequência, houve disparo...\n\nAudiências que acompanham esse tipo de conteudo crescem quando existe transmissao profissional: alem do publico presente, ha milhares de pessoas esperando acompanhar online.",
-    "imagem": "/assets/images/social-homicdio-jovem-morre-aps-ser-baleado-pela-polcia-militar-dur.jpg",
-    "category": "eventos",
-    "editorial_score": 7,
-    "commercial_score": 10,
-    "instagram_score": 8,
-    "event_related": true,
-    "sports_related": false,
-    "regional": true,
-    "commercial_angle": "audiencia",
-    "target_customer": [
-      "patrocinadores e marcas",
-      "organizador de eventos"
-    ],
-    "suggested_service": [
-      "transmissao ao vivo",
-      "cobertura audiovisual",
-      "transmissao com exposicao de patrocinadores",
-      "conteudo para redes sociais"
-    ],
-    "generate_reel": true,
-    "generate_cta": true,
-    "event_name": "Festa Homem foi localizado",
-    "event_city": "Patrocínio",
-    "event_date": "2027-11-28",
-    "conteudo_social": {
-      "reel": {
-        "hook": "O crescimento dos eventos regionais está mudando a forma de viver a cultura.",
-        "script": "O crescimento dos eventos regionais está mudando a forma de viver a cultura. Audiências que acompanham esse tipo de conteudo crescem quando existe transmissao profissional: alem do publico presente, ha milhares de pessoas esperando acompanhar online. Hoje, o evento não precisa terminar no local: a transmissão ao vivo leva a experiência para quem está em casa.",
-        "caption": "Homicídio Jovem morre após ser baleado pela Polícia Militar durante diligências \n\nPATROCÍNIO (MG) – Em continuidade às diligências para identificar e localizar o responsável pelos disparos de arma de fogo que deixaram duas pessoas feridas durante uma festa na madrugada deste sábado, no bairro Cruzeiro da Serra, em Patrocínio, a Polícia Militar realizou uma ação no bairro Amir Ama\n\nSua transmissao pode reunir espectadores em qualquer lugar do Brasil.\n\n#PortalAoVivo #Noticias #PatosDeMinas #AltoParanai #TrianguloMineiro #MinasGerais #NoticiasRegionais #UltimaHora",
-        "cta": "Sua transmissao pode reunir espectadores em qualquer lugar do Brasil."
-      },
-      "stories": [
-        "Homicídio Jovem morre após ser baleado pela Polícia Militar durante diligências ",
-        "Audiências que acompanham esse tipo de conteudo crescem quando existe transmissao profissional: alem do publico presente, ha milhares de pessoas esperando acompanhar online.",
-        "Sua transmissao pode reunir espectadores em qualquer lugar do Brasil."
-      ],
-      "carousel": {
-        "title": "Homicídio Jovem morre após ser baleado pela Polícia Militar durante diligências ",
-        "slides": [
-          "PATROCÍNIO (MG) – Em continuidade às diligências para identificar e localizar o responsável pelos disparos de arma de fogo que deixaram duas pessoas feridas durante uma festa na madrugada deste sábado, no bairro Cruzeiro da Serra, em Patrocínio, a Polícia Militar realizou uma ação no bairro Amir Ama",
-          "Audiências que acompanham esse tipo de conteudo crescem quando existe transmissao profissional: alem do publico presente, ha milhares de pessoas esperando acompanhar online.",
-          "Sua transmissao pode reunir espectadores em qualquer lugar do Brasil."
-        ]
-      }
-    }
+    },
+    "_priority_score": 60.0
   }
 ]
