@@ -487,6 +487,32 @@
       "aprovado_em": "",
       "observacao": "",
       "_displayed": false
+    },
+    {
+      "lead_id": "lev-70902c0566",
+      "event_id": "evt-b543e53a0a",
+      "event_name": "Exposição fotográfica",
+      "city": "Patos de Minas",
+      "days_until_event": 6,
+      "event_timing": "em_breve",
+      "prospecting_priority": "urgente",
+      "contact_window": "urgente",
+      "potential_client_type": [
+        "prefeitura"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "exposicao de patrocinadores"
+      ],
+      "lead_score": 8.6,
+      "prospecting_score": 8.3,
+      "rascunho": "Ola! Vimos a noticia sobre Exposição fotográfica em Patos de Minas. O Portal Ao Vivo transmite eventos ao vivo e produz cobertura audiovisual, levando a programacao para quem nao pode ir ao local e ampliando a visibilidade dos patrocinadores. Podemos conversar sobre uma transmissao para esse evento?",
+      "status": "pendente",
+      "enviado_em": "",
+      "aprovado_em": "",
+      "observacao": "",
+      "_displayed": false
     }
   ]
 }
