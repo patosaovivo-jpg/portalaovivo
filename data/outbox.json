@@ -513,6 +513,32 @@
       "aprovado_em": "",
       "observacao": "",
       "_displayed": false
+    },
+    {
+      "lead_id": "lev-30197b9416",
+      "event_id": "evt-28a59326df",
+      "event_name": "Feira (8/12)",
+      "city": "Lagoa Formosa",
+      "days_until_event": 11,
+      "event_timing": "em_breve",
+      "prospecting_priority": "urgente",
+      "contact_window": "urgente",
+      "potential_client_type": [
+        "camara municipal"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "conteudo para redes sociais"
+      ],
+      "lead_score": 8.5,
+      "prospecting_score": 8.3,
+      "rascunho": "Ola! Vimos a noticia sobre Feira (8/12) em Lagoa Formosa. O Portal Ao Vivo pode transmitir e registrar a cerimonia com qualidade profissional. Podemos conversar?",
+      "status": "pendente",
+      "enviado_em": "",
+      "aprovado_em": "",
+      "observacao": "",
+      "_displayed": false
     }
   ]
 }
