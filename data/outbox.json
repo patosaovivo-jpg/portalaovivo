@@ -539,6 +539,33 @@
       "aprovado_em": "",
       "observacao": "",
       "_displayed": false
+    },
+    {
+      "lead_id": "lev-818c51dea9",
+      "event_id": "evt-bff8be780d",
+      "event_name": "Feira (3), estabelece o prazo de 60 dias",
+      "city": "Monte Carmelo",
+      "days_until_event": 5,
+      "event_timing": "em_breve",
+      "prospecting_priority": "urgente",
+      "contact_window": "urgente",
+      "potential_client_type": [
+        "prefeitura"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "entrevistas",
+        "exposicao de patrocinadores"
+      ],
+      "lead_score": 8.3,
+      "prospecting_score": 8.2,
+      "rascunho": "Ola! Vimos a noticia sobre Feira (3), estabelece o prazo de 60 dias em Monte Carmelo. O Portal Ao Vivo transmite eventos ao vivo e produz cobertura audiovisual, levando a programacao para quem nao pode ir ao local e ampliando a visibilidade dos patrocinadores. Podemos conversar sobre uma transmissao para esse evento?",
+      "status": "pendente",
+      "enviado_em": "",
+      "aprovado_em": "",
+      "observacao": "",
+      "_displayed": false
     }
   ]
 }

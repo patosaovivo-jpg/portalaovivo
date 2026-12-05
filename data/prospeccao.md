@@ -2,19 +2,19 @@
 
 > Gerado automaticamente pelo pipeline. `suggested_outreach` é **rascunho** — nada é enviado automaticamente.
 
-**Leads ativos:** 310  
+**Leads ativos:** 313  
 
 ## Agenda de contato
 
 | Prioridade | Quantidade |
 |---|---|
 | muito_urgente | 27 |
-| urgente | 93 |
+| urgente | 95 |
 | alto | 5 |
 | médio | 1 |
 | baixo | 2 |
-| monitorar | 182 |
-| **Total** | **310** |
+| monitorar | 183 |
+| **Total** | **313** |
 
 ## Prioridade de hoje
 
@@ -49,6 +49,7 @@
 - Festa de Santa Terezinha reúne fiéis [-] — muito perto do evento (faltam 1 dias).
 - Feira (05) [Patos de Minas] — muito perto do evento (faltam 2 dias).
 - Corrida da Paróquia São João Paulo II [Patrocínio] — muito perto do evento (faltam 2 dias).
+- Feira (4) [Patos de Minas] — muito perto do evento (faltam 2 dias).
 
 ## Passados (não prospectar para transmissão)
 
