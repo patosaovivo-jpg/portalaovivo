@@ -21909,7 +21909,129 @@
       "contato_status": "",
       "ultima_contato": "",
       "prospecting_score": 7.3
+    },
+    "Monte Carmelo - Carro invade contramão e provoca engavetamen|Monte Carmelo|2026-12-06": {
+      "lead_score": 6.0,
+      "priority": "MEDIA",
+      "event_name": "Monte Carmelo - Carro invade contramão e provoca engavetamen",
+      "event_type": "",
+      "city": "Monte Carmelo",
+      "event_date": "2026-12-06",
+      "days_until_event": 0,
+      "event_timing": "hoje",
+      "organizer": "",
+      "estimated_audience": null,
+      "porte": "",
+      "recurring": false,
+      "edition": null,
+      "sponsors": [],
+      "sponsors_count": 0,
+      "source": "Patos 1",
+      "source_url": "https://www.patos1.com.br/noticia/monte-carmelo-carro-invade-contramao-e-provoca-engavetamento-com-tres-veiculos-na-mg-190-quatro-pessoas-ficam-feridas",
+      "commercial_angle": "alcance",
+      "suggested_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual"
+      ],
+      "target_customer": [
+        "organizador de eventos"
+      ],
+      "commercial_score": 8,
+      "instagram_score": 7,
+      "transmission_opportunity": 9,
+      "status": "novo",
+      "updated_at": "2026-12-06T20:59:54.405659-03:00",
+      "detected_at": "2026-12-06T20:59:54.405659-03:00",
+      "lead_id": "lev-cf3ab45a7b",
+      "event_id": "evt-7391ee4aa5",
+      "recurring_event": false,
+      "recurrence_pattern": "",
+      "previous_event_detected": false,
+      "organizer_type": "",
+      "organizer_source": "",
+      "organizer_url": "",
+      "sponsors_detected": false,
+      "sponsors_evidence": [],
+      "potential_client_type": [
+        "organizador de eventos"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual"
+      ],
+      "commercial_need": "Ampliar o alcance do evento alem do publico presente.",
+      "contact_window": "urgente",
+      "prospecting_priority": "muito_urgente",
+      "recommended_contact_window": "Urgente — contactar imediatamente (a menos de 20 dias)",
+      "contact_reason": "Em monte carmelo, faltam 0 dias.",
+      "suggested_outreach": "",
+      "contact_history": [],
+      "notes": "",
+      "contato_status": "",
+      "ultima_contato": "",
+      "prospecting_score": 5.8
+    },
+    "Acidente Acidente de trânsito envolvendo três veículos deixa|Alto Paranaíba|": {
+      "lead_score": 5.6,
+      "priority": "BAIXA",
+      "event_name": "Acidente Acidente de trânsito envolvendo três veículos deixa",
+      "event_type": "",
+      "city": "Alto Paranaíba",
+      "event_date": "",
+      "days_until_event": null,
+      "event_timing": "sem_data",
+      "organizer": "",
+      "estimated_audience": null,
+      "porte": "",
+      "recurring": false,
+      "edition": null,
+      "sponsors": [],
+      "sponsors_count": 0,
+      "source": "Patrocinio Online",
+      "source_url": "https://www.patrocinioonline.com.br/noticias/acidente-de-transito-envolvendo-tres-veiculos-deixa-feridos-na-mg-190-em-monte-carmelo",
+      "commercial_angle": "alcance",
+      "suggested_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual"
+      ],
+      "target_customer": [
+        "organizador de eventos"
+      ],
+      "commercial_score": 8,
+      "instagram_score": 7,
+      "transmission_opportunity": 9,
+      "status": "novo",
+      "updated_at": "2026-12-06T21:00:01.096715-03:00",
+      "detected_at": "2026-12-06T21:00:01.096715-03:00",
+      "lead_id": "lev-f0364c9f78",
+      "event_id": "evt-479d1a2708",
+      "recurring_event": false,
+      "recurrence_pattern": "",
+      "previous_event_detected": false,
+      "organizer_type": "",
+      "organizer_source": "",
+      "organizer_url": "",
+      "sponsors_detected": false,
+      "sponsors_evidence": [],
+      "potential_client_type": [
+        "organizador de eventos"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual"
+      ],
+      "commercial_need": "Ampliar o alcance do evento alem do publico presente.",
+      "contact_window": "monitorar",
+      "prospecting_priority": "monitorar",
+      "recommended_contact_window": "Monitorar (evento ainda distante ou sem data)",
+      "contact_reason": "Em alto paranaíba.",
+      "suggested_outreach": "",
+      "contact_history": [],
+      "notes": "",
+      "contato_status": "",
+      "ultima_contato": "",
+      "prospecting_score": 5.3
     }
   },
-  "atualizado": "2026-12-06T12:18:49.685365-03:00"
+  "atualizado": "2026-12-06T21:00:04.064597-03:00"
 }
