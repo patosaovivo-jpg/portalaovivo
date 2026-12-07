@@ -22031,7 +22031,75 @@
       "contato_status": "",
       "ultima_contato": "",
       "prospecting_score": 5.3
+    },
+    "Polícia Homem morre após ser esfaqueado no pescoço durante d|Patrocínio|2027-12-06": {
+      "lead_score": 5.9,
+      "priority": "BAIXA",
+      "event_name": "Polícia Homem morre após ser esfaqueado no pescoço durante d",
+      "event_type": "encontro cultural",
+      "city": "Patrocínio",
+      "event_date": "2027-12-06",
+      "days_until_event": 364,
+      "event_timing": "futuro",
+      "organizer": "",
+      "estimated_audience": null,
+      "porte": "",
+      "recurring": false,
+      "edition": null,
+      "sponsors": [],
+      "sponsors_count": 0,
+      "source": "Patrocinio Online",
+      "source_url": "https://www.patrocinioonline.com.br/noticias/homem-morre-apos-ser-esfaqueado-no-pescoco-durante-discussao-com-o-proprio-irmao",
+      "commercial_angle": "alcance",
+      "suggested_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "transmissao com exposicao de patrocinadores",
+        "conteudo para redes sociais"
+      ],
+      "target_customer": [
+        "organizadores de eventos empresariais",
+        "patrocinadores e marcas",
+        "organizador de eventos"
+      ],
+      "commercial_score": 8,
+      "instagram_score": 7,
+      "transmission_opportunity": 9,
+      "status": "novo",
+      "updated_at": "2026-12-07T03:09:45.993874-03:00",
+      "detected_at": "2026-12-07T03:09:45.993874-03:00",
+      "lead_id": "lev-2a9180c735",
+      "event_id": "evt-12796263ed",
+      "recurring_event": false,
+      "recurrence_pattern": "",
+      "previous_event_detected": false,
+      "organizer_type": "",
+      "organizer_source": "",
+      "organizer_url": "",
+      "sponsors_detected": false,
+      "sponsors_evidence": [],
+      "potential_client_type": [
+        "prefeitura",
+        "secretaria municipal",
+        "produtor de eventos"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "conteudo para redes sociais"
+      ],
+      "commercial_need": "Registrar e divulgar a programacao cultural para a regiao.",
+      "contact_window": "monitorar",
+      "prospecting_priority": "monitorar",
+      "recommended_contact_window": "Monitorar (evento ainda distante ou sem data)",
+      "contact_reason": "Evento 'encontro cultural', em patrocínio, faltam 364 dias.",
+      "suggested_outreach": "",
+      "contact_history": [],
+      "notes": "",
+      "contato_status": "",
+      "ultima_contato": "",
+      "prospecting_score": 5.3
     }
   },
-  "atualizado": "2026-12-06T21:00:08.898597-03:00"
+  "atualizado": "2026-12-07T03:09:50.229180-03:00"
 }
