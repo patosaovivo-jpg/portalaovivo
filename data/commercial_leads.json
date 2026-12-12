@@ -23123,7 +23123,75 @@
       "contato_status": "",
       "ultima_contato": "",
       "prospecting_score": 8.0
+    },
+    "Encontro da Instância|Varjão de Minas|2027-12-09": {
+      "lead_score": 5.8,
+      "priority": "BAIXA",
+      "event_name": "Encontro da Instância",
+      "event_type": "feira",
+      "city": "Varjão de Minas",
+      "event_date": "2027-12-09",
+      "days_until_event": 363,
+      "event_timing": "futuro",
+      "organizer": "",
+      "estimated_audience": null,
+      "porte": "",
+      "recurring": false,
+      "edition": null,
+      "sponsors": [],
+      "sponsors_count": 0,
+      "source": "Patos 1",
+      "source_url": "https://www.patos1.com.br/noticia/lagoa-formosa-recebe-representantes-do-instituto-de-governanca-regional-para-discutir-estrategias-de-fortalecimento-do-turismo",
+      "commercial_angle": "alcance",
+      "suggested_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "conteudo para redes sociais"
+      ],
+      "target_customer": [
+        "prefeitura",
+        "organizador de eventos"
+      ],
+      "commercial_score": 8,
+      "instagram_score": 7,
+      "transmission_opportunity": 9,
+      "status": "novo",
+      "updated_at": "2026-12-11T23:11:51.077843-03:00",
+      "detected_at": "2026-12-11T23:11:51.077843-03:00",
+      "lead_id": "lev-167c650ebf",
+      "event_id": "evt-cf0ad2eeef",
+      "recurring_event": false,
+      "recurrence_pattern": "",
+      "previous_event_detected": false,
+      "organizer_type": "",
+      "organizer_source": "",
+      "organizer_url": "",
+      "sponsors_detected": false,
+      "sponsors_evidence": [],
+      "potential_client_type": [
+        "organizador de feiras",
+        "associacao",
+        "sindicato",
+        "empresa"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "entrevistas",
+        "exposicao de patrocinadores"
+      ],
+      "commercial_need": "Mostrar os expositores para um publico maior que o da visita presencial.",
+      "contact_window": "monitorar",
+      "prospecting_priority": "monitorar",
+      "recommended_contact_window": "Monitorar (evento ainda distante ou sem data)",
+      "contact_reason": "Evento 'feira', em varjão de minas, faltam 363 dias.",
+      "suggested_outreach": "",
+      "contact_history": [],
+      "notes": "",
+      "contato_status": "",
+      "ultima_contato": "",
+      "prospecting_score": 5.3
     }
   },
-  "atualizado": "2026-12-11T05:56:15.987453-03:00"
+  "atualizado": "2026-12-11T23:11:56.183951-03:00"
 }
