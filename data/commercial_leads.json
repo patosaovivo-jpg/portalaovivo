@@ -23191,7 +23191,81 @@
       "contato_status": "",
       "ultima_contato": "",
       "prospecting_score": 5.3
+    },
+    "Desfile de 7 de Setembro|Patos de Minas|2027-09-07": {
+      "lead_score": 6.3,
+      "priority": "MEDIA",
+      "event_name": "Desfile de 7 de Setembro",
+      "event_type": "feira",
+      "city": "Patos de Minas",
+      "event_date": "2027-09-07",
+      "days_until_event": 269,
+      "event_timing": "futuro",
+      "organizer": "Clube Notícia",
+      "estimated_audience": null,
+      "porte": "",
+      "recurring": false,
+      "edition": null,
+      "sponsors": [],
+      "sponsors_count": 0,
+      "source": "Patos 1",
+      "source_url": "https://www.patos1.com.br/noticia/patos-de-minas-professor-fala-apos-absolvicao-de-acusacoes-de-abusos-contra-criancas-e-relata-ameacas-prisao-e-impactos-na-vida-pessoal",
+      "commercial_angle": "alcance",
+      "suggested_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "transmissao com exposicao de patrocinadores",
+        "conteudo para redes sociais",
+        "transmissao hibrida"
+      ],
+      "target_customer": [
+        "prefeitura",
+        "ligas e clubes esportivos",
+        "patrocinadores e marcas",
+        "associacoes e sindicatos",
+        "organizador de eventos"
+      ],
+      "commercial_score": 8,
+      "instagram_score": 8,
+      "transmission_opportunity": 9,
+      "status": "novo",
+      "updated_at": "2026-12-12T14:48:27.830614-03:00",
+      "detected_at": "2026-12-12T14:48:27.830614-03:00",
+      "lead_id": "lev-0457396510",
+      "event_id": "evt-67fb940992",
+      "recurring_event": false,
+      "recurrence_pattern": "",
+      "previous_event_detected": false,
+      "organizer_type": "clube esportivo",
+      "organizer_source": "Citado na notícia de Patos 1",
+      "organizer_url": "",
+      "sponsors_detected": false,
+      "sponsors_evidence": [],
+      "potential_client_type": [
+        "clube esportivo",
+        "organizador de feiras",
+        "associacao",
+        "sindicato",
+        "empresa"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "entrevistas",
+        "exposicao de patrocinadores"
+      ],
+      "commercial_need": "Mostrar os expositores para um publico maior que o da visita presencial.",
+      "contact_window": "monitorar",
+      "prospecting_priority": "monitorar",
+      "recommended_contact_window": "Monitorar (evento ainda distante ou sem data)",
+      "contact_reason": "Evento 'feira', em patos de minas, faltam 269 dias, organizador em evidência.",
+      "suggested_outreach": "",
+      "contact_history": [],
+      "notes": "",
+      "contato_status": "",
+      "ultima_contato": "",
+      "prospecting_score": 6.1
     }
   },
-  "atualizado": "2026-12-11T23:12:01.570620-03:00"
+  "atualizado": "2026-12-12T14:48:39.323840-03:00"
 }
