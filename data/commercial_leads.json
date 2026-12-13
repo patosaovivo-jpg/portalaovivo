@@ -23265,7 +23265,76 @@
       "contato_status": "",
       "ultima_contato": "",
       "prospecting_score": 6.1
+    },
+    "Encontro|Patrocínio|2027-12-12": {
+      "lead_score": 5.9,
+      "priority": "BAIXA",
+      "event_name": "Encontro",
+      "event_type": "encontro cultural",
+      "city": "Patrocínio",
+      "event_date": "2027-12-12",
+      "days_until_event": 364,
+      "event_timing": "futuro",
+      "organizer": "",
+      "estimated_audience": null,
+      "porte": "",
+      "recurring": false,
+      "edition": null,
+      "sponsors": [],
+      "sponsors_count": 0,
+      "source": "Patrocinio Online",
+      "source_url": "https://www.patrocinioonline.com.br/noticias/arena-musical-reune-cris-rodrigues-e-convidados-neste-sabado-no-lions-clube-de-patrocinio",
+      "commercial_angle": "alcance",
+      "suggested_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "transmissao com exposicao de patrocinadores",
+        "conteudo para redes sociais"
+      ],
+      "target_customer": [
+        "ligas e clubes esportivos",
+        "patrocinadores e marcas",
+        "associacoes e sindicatos",
+        "organizador de eventos"
+      ],
+      "commercial_score": 8,
+      "instagram_score": 7,
+      "transmission_opportunity": 9,
+      "status": "novo",
+      "updated_at": "2026-12-13T04:25:25.347807-03:00",
+      "detected_at": "2026-12-13T04:25:25.347807-03:00",
+      "lead_id": "lev-6e7de9fcdc",
+      "event_id": "evt-ea42f8fca3",
+      "recurring_event": false,
+      "recurrence_pattern": "",
+      "previous_event_detected": false,
+      "organizer_type": "",
+      "organizer_source": "",
+      "organizer_url": "",
+      "sponsors_detected": false,
+      "sponsors_evidence": [],
+      "potential_client_type": [
+        "prefeitura",
+        "secretaria municipal",
+        "produtor de eventos"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "conteudo para redes sociais"
+      ],
+      "commercial_need": "Registrar e divulgar a programacao cultural para a regiao.",
+      "contact_window": "monitorar",
+      "prospecting_priority": "monitorar",
+      "recommended_contact_window": "Monitorar (evento ainda distante ou sem data)",
+      "contact_reason": "Evento 'encontro cultural', em patrocínio, faltam 364 dias.",
+      "suggested_outreach": "",
+      "contact_history": [],
+      "notes": "",
+      "contato_status": "",
+      "ultima_contato": "",
+      "prospecting_score": 5.3
     }
   },
-  "atualizado": "2026-12-12T14:48:45.372101-03:00"
+  "atualizado": "2026-12-13T04:25:29.257065-03:00"
 }
