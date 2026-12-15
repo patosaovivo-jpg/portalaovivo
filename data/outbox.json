@@ -592,6 +592,33 @@
       "aprovado_em": "",
       "observacao": "",
       "_displayed": false
+    },
+    {
+      "lead_id": "lev-b6935d76be",
+      "event_id": "evt-46bd3db0ae",
+      "event_name": "Feira (14), o Projeto de Lei Ordinária nº",
+      "city": "Patrocínio",
+      "days_until_event": 6,
+      "event_timing": "em_breve",
+      "prospecting_priority": "urgente",
+      "contact_window": "urgente",
+      "potential_client_type": [
+        "camara municipal"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "entrevistas",
+        "exposicao de patrocinadores"
+      ],
+      "lead_score": 8.0,
+      "prospecting_score": 8.1,
+      "rascunho": "Ola! Vimos a noticia sobre Feira (14), o Projeto de Lei Ordinária nº em Patrocínio. O Portal Ao Vivo pode transmitir e registrar a cerimonia com qualidade profissional. Podemos conversar?",
+      "status": "pendente",
+      "enviado_em": "",
+      "aprovado_em": "",
+      "observacao": "",
+      "_displayed": false
     }
   ]
 }
