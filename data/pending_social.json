@@ -5078,5 +5078,59 @@
       }
     },
     "_priority_score": 66.0
+  },
+  {
+    "titulo": "Câmara de Lagoa Formosa encerra atividades legislativas de 2026 com aprovação de projetos, requerimentos e eleição da nova Mesa Diretora",
+    "link": "https://www.patos1.com.br/noticia/camara-de-lagoa-formosa-encerra-atividades-legislativas-de-2026-com-aprovacao-de-projetos-requerimentos-e-eleicao-da-nova-mesa-diretora",
+    "fonte": "Patos 1",
+    "tema": "Política",
+    "resumo": "Câmara de Lagoa Formosa encerra atividades legislativas de 2026 com aprovação de projetos, requerimentos e eleição da nova Mesa Diretora\n\nÚltima reunião ordinária do ano foi marcada por votações e pela escolha dos vereadores que estarão à frente do Legislativo no biênio 2027/2028. Parlamentares retornam às atividades em fevereiro.\n\nCâmara Municipal de Lagoa Formosa realizou, na noite de terça-feira (15/12),\n\na 34ª Reunião Ordinária de 2026, marcando oficialmente o encerramento dos\n\nPara quem nao consegue estar no local, uma transmissao ao vivo amplia o alcance do evento e permite acompanhar a programacao de qualquer lugar.",
+    "imagem": "/assets/images/default.jpg",
+    "category": "eventos",
+    "editorial_score": 8,
+    "commercial_score": 8,
+    "instagram_score": 7,
+    "event_related": true,
+    "sports_related": false,
+    "regional": true,
+    "commercial_angle": "alcance",
+    "target_customer": [
+      "prefeitura",
+      "camara municipal",
+      "patrocinadores e marcas",
+      "organizador de eventos"
+    ],
+    "suggested_service": [
+      "transmissao ao vivo",
+      "cobertura audiovisual",
+      "transmissao com exposicao de patrocinadores",
+      "conteudo para redes sociais"
+    ],
+    "generate_reel": true,
+    "generate_cta": true,
+    "event_name": "Feira (15/12), a 34ª Reunião Ordinária de 2026",
+    "event_city": "Lagoa Formosa",
+    "event_date": "2027-02-01",
+    "conteudo_social": {
+      "reel": {
+        "hook": "O crescimento dos eventos regionais está mudando a forma de viver a cultura.",
+        "script": "O crescimento dos eventos regionais está mudando a forma de viver a cultura. Para quem nao consegue estar no local, uma transmissao ao vivo amplia o alcance do evento e permite acompanhar a programacao de qualquer lugar. Hoje, o evento não precisa terminar no local: a transmissão ao vivo leva a experiência para quem está em casa.",
+        "caption": "Câmara de Lagoa Formosa encerra atividades legislativas de 2026 com aprovação de\n\nCâmara de Lagoa Formosa encerra atividades legislativas de 2026 com aprovação de projetos, requerimentos e eleição da nova Mesa Diretora\n\nSeu evento pode chegar muito alem do publico presente.\n\n#PortalAoVivo #Noticias #PatosDeMinas #AltoParanai #TrianguloMineiro #MinasGerais #NoticiasRegionais #UltimaHora",
+        "cta": "Seu evento pode chegar muito alem do publico presente."
+      },
+      "stories": [
+        "Câmara de Lagoa Formosa encerra atividades legislativas de 2026 com aprovação de",
+        "Para quem nao consegue estar no local, uma transmissao ao vivo amplia o alcance do evento e permite acompanhar a programacao de qualquer lugar.",
+        "Seu evento pode chegar muito alem do publico presente."
+      ],
+      "carousel": {
+        "title": "Câmara de Lagoa Formosa encerra atividades legislativas de 2026 com aprovação de",
+        "slides": [
+          "Câmara de Lagoa Formosa encerra atividades legislativas de 2026 com aprovação de projetos, requerimentos e eleição da nova Mesa Diretora",
+          "Para quem nao consegue estar no local, uma transmissao ao vivo amplia o alcance do evento e permite acompanhar a programacao de qualquer lugar.",
+          "Seu evento pode chegar muito alem do publico presente."
+        ]
+      }
+    }
   }
 ]

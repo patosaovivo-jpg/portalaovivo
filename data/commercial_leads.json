@@ -24151,7 +24151,77 @@
       "contato_status": "",
       "ultima_contato": "",
       "prospecting_score": 5.2
+    },
+    "Feira (15/12), a 34ª Reunião Ordinária de 2026|Lagoa Formosa|2027-02-01": {
+      "lead_score": 7.1,
+      "priority": "MEDIA",
+      "event_name": "Feira (15/12), a 34ª Reunião Ordinária de 2026",
+      "event_type": "festa",
+      "city": "Lagoa Formosa",
+      "event_date": "2027-02-01",
+      "days_until_event": 46,
+      "event_timing": "futuro",
+      "organizer": "Câmara Municipal de Lagoa Formosa",
+      "estimated_audience": null,
+      "porte": "",
+      "recurring": false,
+      "edition": null,
+      "sponsors": [],
+      "sponsors_count": 0,
+      "source": "Patos 1",
+      "source_url": "https://www.patos1.com.br/noticia/camara-de-lagoa-formosa-encerra-atividades-legislativas-de-2026-com-aprovacao-de-projetos-requerimentos-e-eleicao-da-nova-mesa-diretora",
+      "commercial_angle": "alcance",
+      "suggested_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "transmissao com exposicao de patrocinadores",
+        "conteudo para redes sociais"
+      ],
+      "target_customer": [
+        "prefeitura",
+        "camara municipal",
+        "patrocinadores e marcas",
+        "organizador de eventos"
+      ],
+      "commercial_score": 8,
+      "instagram_score": 7,
+      "transmission_opportunity": 9,
+      "status": "novo",
+      "updated_at": "2026-12-17T18:51:22.335966-03:00",
+      "detected_at": "2026-12-17T18:51:22.335966-03:00",
+      "lead_id": "lev-9fa5b9e460",
+      "event_id": "evt-9554890980",
+      "recurring_event": false,
+      "recurrence_pattern": "",
+      "previous_event_detected": false,
+      "organizer_type": "camara municipal",
+      "organizer_source": "Citado na notícia de Patos 1",
+      "organizer_url": "",
+      "sponsors_detected": false,
+      "sponsors_evidence": [],
+      "potential_client_type": [
+        "camara municipal",
+        "prefeitura",
+        "associacao",
+        "organizador de eventos"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "conteudo para redes sociais"
+      ],
+      "commercial_need": "Ampliar o alcance da festa para quem nao vai ao local e registrar a programacao.",
+      "contact_window": "prospectar",
+      "prospecting_priority": "baixo",
+      "recommended_contact_window": "Prospectar (janela ideal: até 90 dias antes)",
+      "contact_reason": "Evento 'festa', em lagoa formosa, faltam 46 dias, organizador em evidência.",
+      "suggested_outreach": "",
+      "contact_history": [],
+      "notes": "",
+      "contato_status": "",
+      "ultima_contato": "",
+      "prospecting_score": 7.2
     }
   },
-  "atualizado": "2026-12-17T14:42:39.467942-03:00"
+  "atualizado": "2026-12-17T18:51:25.293594-03:00"
 }
