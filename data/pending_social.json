@@ -5126,5 +5126,57 @@
       }
     },
     "_priority_score": 51.0
+  },
+  {
+    "titulo": "Escola Municipal André Luiz de Carvalho Coelho realiza premiação da OBMEP Mirim e abre Feira de Ciências",
+    "link": "https://www.patos1.com.br/noticia/escola-municipal-andre-luiz-de-carvalho-coelho-realiza-premiacao-da-obmep-mirim-e-abre-feira-de-ciencias",
+    "fonte": "Patos 1",
+    "tema": "Local e Cidades",
+    "resumo": "Escola Municipal André Luiz de Carvalho Coelho realiza premiação da OBMEP Mirim e abre Feira de Ciências\n\nSolenidade reconheceu o desempenho dos estudantes na Olimpíada Brasileira de Matemática das Escolas Públicas e reuniu alunos, professores, familiares e equipe escolar em Lagoa Formosa.\n\nEscola Municipal André Luiz de Carvalho Coelho, em Lagoa Formosa, realizou\n\nnesta quarta-feira (16/12) uma cerimônia especial para homenagear os estudantes\n\nCom transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao.",
+    "imagem": "/assets/images/default.jpg",
+    "category": "esportes",
+    "editorial_score": 8,
+    "commercial_score": 10,
+    "instagram_score": 10,
+    "event_related": true,
+    "sports_related": true,
+    "regional": true,
+    "commercial_angle": "esporte",
+    "target_customer": [
+      "organizador de eventos"
+    ],
+    "suggested_service": [
+      "transmissao ao vivo",
+      "cobertura audiovisual",
+      "transmissao esportiva",
+      "producao multicamera",
+      "conteudo para redes sociais"
+    ],
+    "generate_reel": true,
+    "generate_cta": true,
+    "event_name": "Feira de Ciências",
+    "event_city": "Lagoa Formosa",
+    "event_date": "2027-12-16",
+    "conteudo_social": {
+      "reel": {
+        "hook": "O crescimento dos eventos regionais está mudando a forma de viver a cultura.",
+        "script": "O crescimento dos eventos regionais está mudando a forma de viver a cultura. Com transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao. Hoje, o evento não precisa terminar no local: a transmissão ao vivo leva a experiência para quem está em casa.",
+        "caption": "Escola Municipal André Luiz de Carvalho Coelho realiza premiação da OBMEP Mirim \n\nEscola Municipal André Luiz de Carvalho Coelho realiza premiação da OBMEP Mirim e abre Feira de Ciências\n\nA transmissao esportiva profissional leva cada lance para a torcida de toda a regiao.\n\n#PortalAoVivo #Noticias #PatosDeMinas #AltoParanai #TrianguloMineiro #MinasGerais #NoticiasRegionais #UltimaHora",
+        "cta": "A transmissao esportiva profissional leva cada lance para a torcida de toda a regiao."
+      },
+      "stories": [
+        "Escola Municipal André Luiz de Carvalho Coelho realiza premiação da OBMEP Mirim ",
+        "Com transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao.",
+        "A transmissao esportiva profissional leva cada lance para a torcida de toda a regiao."
+      ],
+      "carousel": {
+        "title": "Escola Municipal André Luiz de Carvalho Coelho realiza premiação da OBMEP Mirim ",
+        "slides": [
+          "Escola Municipal André Luiz de Carvalho Coelho realiza premiação da OBMEP Mirim e abre Feira de Ciências",
+          "Com transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao.",
+          "A transmissao esportiva profissional leva cada lance para a torcida de toda a regiao."
+        ]
+      }
+    }
   }
 ]

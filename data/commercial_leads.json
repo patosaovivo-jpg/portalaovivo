@@ -24558,7 +24558,76 @@
       "contato_status": "",
       "ultima_contato": "",
       "prospecting_score": 5.3
+    },
+    "Feira de Ciências|Lagoa Formosa|2027-12-16": {
+      "lead_score": 6.8,
+      "priority": "MEDIA",
+      "event_name": "Feira de Ciências",
+      "event_type": "feira",
+      "city": "Lagoa Formosa",
+      "event_date": "2027-12-16",
+      "days_until_event": 363,
+      "event_timing": "futuro",
+      "organizer": "",
+      "estimated_audience": null,
+      "porte": "",
+      "recurring": true,
+      "edition": null,
+      "sponsors": [],
+      "sponsors_count": 0,
+      "source": "Patos 1",
+      "source_url": "https://www.patos1.com.br/noticia/escola-municipal-andre-luiz-de-carvalho-coelho-realiza-premiacao-da-obmep-mirim-e-abre-feira-de-ciencias",
+      "commercial_angle": "esporte",
+      "suggested_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "transmissao esportiva",
+        "producao multicamera",
+        "conteudo para redes sociais"
+      ],
+      "target_customer": [
+        "organizador de eventos"
+      ],
+      "commercial_score": 10,
+      "instagram_score": 10,
+      "transmission_opportunity": 10,
+      "status": "novo",
+      "updated_at": "2026-12-18T14:33:59.496429-03:00",
+      "detected_at": "2026-12-18T14:33:59.496429-03:00",
+      "lead_id": "lev-4da21de979",
+      "event_id": "evt-0366e39ee9",
+      "recurring_event": true,
+      "recurrence_pattern": "recorrente",
+      "previous_event_detected": false,
+      "organizer_type": "",
+      "organizer_source": "",
+      "organizer_url": "",
+      "sponsors_detected": false,
+      "sponsors_evidence": [],
+      "potential_client_type": [
+        "organizador de feiras",
+        "associacao",
+        "sindicato",
+        "empresa"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "entrevistas",
+        "exposicao de patrocinadores"
+      ],
+      "commercial_need": "Mostrar os expositores para um publico maior que o da visita presencial.",
+      "contact_window": "monitorar",
+      "prospecting_priority": "monitorar",
+      "recommended_contact_window": "Monitorar (evento ainda distante ou sem data)",
+      "contact_reason": "Evento 'feira', em lagoa formosa, faltam 363 dias.",
+      "suggested_outreach": "",
+      "contact_history": [],
+      "notes": "",
+      "contato_status": "",
+      "ultima_contato": "",
+      "prospecting_score": 6.0
     }
   },
-  "atualizado": "2026-12-18T09:06:06.102137-03:00"
+  "atualizado": "2026-12-18T14:34:03.566312-03:00"
 }
