@@ -24767,7 +24767,73 @@
       "contato_status": "",
       "ultima_contato": "",
       "prospecting_score": 7.8
+    },
+    "Feira (17/12)|Varjão de Minas|2027-12-17": {
+      "lead_score": 5.8,
+      "priority": "BAIXA",
+      "event_name": "Feira (17/12)",
+      "event_type": "feira",
+      "city": "Varjão de Minas",
+      "event_date": "2027-12-17",
+      "days_until_event": 363,
+      "event_timing": "futuro",
+      "organizer": "",
+      "estimated_audience": null,
+      "porte": "",
+      "recurring": false,
+      "edition": null,
+      "sponsors": [],
+      "sponsors_count": 0,
+      "source": "Patos 1",
+      "source_url": "https://www.patos1.com.br/noticia/colisao-entre-caminhoes-deixa-um-motorista-morto-na-br-365-proximo-a-curva-dos-moreiras",
+      "commercial_angle": "alcance",
+      "suggested_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual"
+      ],
+      "target_customer": [
+        "organizador de eventos"
+      ],
+      "commercial_score": 8,
+      "instagram_score": 7,
+      "transmission_opportunity": 9,
+      "status": "novo",
+      "updated_at": "2026-12-19T00:52:01.790303-03:00",
+      "detected_at": "2026-12-19T00:52:01.790303-03:00",
+      "lead_id": "lev-2dd478bea6",
+      "event_id": "evt-b1b0e20d01",
+      "recurring_event": false,
+      "recurrence_pattern": "",
+      "previous_event_detected": false,
+      "organizer_type": "",
+      "organizer_source": "",
+      "organizer_url": "",
+      "sponsors_detected": false,
+      "sponsors_evidence": [],
+      "potential_client_type": [
+        "organizador de feiras",
+        "associacao",
+        "sindicato",
+        "empresa"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "entrevistas",
+        "exposicao de patrocinadores"
+      ],
+      "commercial_need": "Mostrar os expositores para um publico maior que o da visita presencial.",
+      "contact_window": "monitorar",
+      "prospecting_priority": "monitorar",
+      "recommended_contact_window": "Monitorar (evento ainda distante ou sem data)",
+      "contact_reason": "Evento 'feira', em varjão de minas, faltam 363 dias.",
+      "suggested_outreach": "",
+      "contact_history": [],
+      "notes": "",
+      "contato_status": "",
+      "ultima_contato": "",
+      "prospecting_score": 5.3
     }
   },
-  "atualizado": "2026-12-18T18:39:18.851983-03:00"
+  "atualizado": "2026-12-19T00:52:06.935449-03:00"
 }
