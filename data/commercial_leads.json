@@ -25044,7 +25044,78 @@
       "contato_status": "",
       "ultima_contato": "",
       "prospecting_score": 5.3
+    },
+    "Encontro|Lagoa Formosa|": {
+      "lead_score": 7.3,
+      "priority": "MEDIA",
+      "event_name": "Encontro",
+      "event_type": "festival",
+      "city": "Lagoa Formosa",
+      "event_date": "",
+      "days_until_event": null,
+      "event_timing": "futuro",
+      "organizer": "",
+      "estimated_audience": null,
+      "porte": "",
+      "recurring": false,
+      "edition": null,
+      "sponsors": [],
+      "sponsors_count": 0,
+      "source": "Patos 1",
+      "source_url": "https://www.patos1.com.br/noticia/posto-petrolago-celebra-55-anos-de-historia-e-participa-do-primeiro-natal-iluminado-de-lagoa-formosa",
+      "commercial_angle": "esporte",
+      "suggested_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "transmissao esportiva",
+        "producao multicamera",
+        "transmissao com exposicao de patrocinadores",
+        "conteudo para redes sociais"
+      ],
+      "target_customer": [
+        "patrocinadores e marcas",
+        "organizador de eventos"
+      ],
+      "commercial_score": 10,
+      "instagram_score": 8,
+      "transmission_opportunity": 10,
+      "status": "novo",
+      "updated_at": "2026-12-19T13:36:22.115019-03:00",
+      "detected_at": "2026-12-19T13:36:22.115019-03:00",
+      "lead_id": "lev-90a6b7cc03",
+      "event_id": "evt-14b04eed64",
+      "recurring_event": false,
+      "recurrence_pattern": "",
+      "previous_event_detected": false,
+      "organizer_type": "",
+      "organizer_source": "",
+      "organizer_url": "",
+      "sponsors_detected": false,
+      "sponsors_evidence": [],
+      "potential_client_type": [
+        "produtor de eventos",
+        "organizador de shows",
+        "prefeitura"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "cortes para redes sociais",
+        "entrevistas",
+        "exposicao de patrocinadores"
+      ],
+      "commercial_need": "Alcancar quem nao pode estar presencialmente e dar visibilidade a patrocinadores.",
+      "contact_window": "monitorar",
+      "prospecting_priority": "monitorar",
+      "recommended_contact_window": "Monitorar (evento ainda distante ou sem data)",
+      "contact_reason": "Evento 'festival', em lagoa formosa.",
+      "suggested_outreach": "",
+      "contact_history": [],
+      "notes": "",
+      "contato_status": "",
+      "ultima_contato": "",
+      "prospecting_score": 6.2
     }
   },
-  "atualizado": "2026-12-19T08:35:32.764821-03:00"
+  "atualizado": "2026-12-19T13:36:26.986579-03:00"
 }

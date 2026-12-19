@@ -5176,5 +5176,59 @@
       }
     },
     "_priority_score": 60.0
+  },
+  {
+    "titulo": "Posto Petrolago celebra 55 anos de história e participa do primeiro Natal Iluminado de Lagoa Formosa",
+    "link": "https://www.patos1.com.br/noticia/posto-petrolago-celebra-55-anos-de-historia-e-participa-do-primeiro-natal-iluminado-de-lagoa-formosa",
+    "fonte": "Patos 1",
+    "tema": "Local e Cidades",
+    "resumo": "Posto Petrolago celebra 55 anos de história e participa do primeiro Natal Iluminado de Lagoa Formosa\n\nLocalizado na entrada da cidade, estabelecimento comemora mais de cinco décadas de trajetória em meio à programação natalina, que reúne moradores e visitantes na Praça Zuza Fonseca.\n\nLagoa Formosa, o Posto Petrolago também está participando das comemorações do\n\nprimeiro Natal Iluminado do município. Localizado na entrada da cidade, no\n\nCom transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao.",
+    "imagem": "/assets/images/default.jpg",
+    "category": "esportes",
+    "editorial_score": 7,
+    "commercial_score": 10,
+    "instagram_score": 8,
+    "event_related": true,
+    "sports_related": true,
+    "regional": true,
+    "commercial_angle": "esporte",
+    "target_customer": [
+      "patrocinadores e marcas",
+      "organizador de eventos"
+    ],
+    "suggested_service": [
+      "transmissao ao vivo",
+      "cobertura audiovisual",
+      "transmissao esportiva",
+      "producao multicamera",
+      "transmissao com exposicao de patrocinadores",
+      "conteudo para redes sociais"
+    ],
+    "generate_reel": true,
+    "generate_cta": true,
+    "event_name": "Encontro",
+    "event_city": "Lagoa Formosa",
+    "event_date": "",
+    "conteudo_social": {
+      "reel": {
+        "hook": "O crescimento dos eventos regionais está mudando a forma de viver a cultura.",
+        "script": "O crescimento dos eventos regionais está mudando a forma de viver a cultura. Com transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao. Hoje, o evento não precisa terminar no local: a transmissão ao vivo leva a experiência para quem está em casa.",
+        "caption": "Posto Petrolago celebra 55 anos de história e participa do primeiro Natal Ilumin\n\nPosto Petrolago celebra 55 anos de história e participa do primeiro Natal Iluminado de Lagoa Formosa\n\nA transmissao esportiva profissional leva cada lance para a torcida de toda a regiao.\n\n#PortalAoVivo #Noticias #PatosDeMinas #AltoParanai #TrianguloMineiro #MinasGerais #NoticiasRegionais #UltimaHora",
+        "cta": "A transmissao esportiva profissional leva cada lance para a torcida de toda a regiao."
+      },
+      "stories": [
+        "Posto Petrolago celebra 55 anos de história e participa do primeiro Natal Ilumin",
+        "Com transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao.",
+        "A transmissao esportiva profissional leva cada lance para a torcida de toda a regiao."
+      ],
+      "carousel": {
+        "title": "Posto Petrolago celebra 55 anos de história e participa do primeiro Natal Ilumin",
+        "slides": [
+          "Posto Petrolago celebra 55 anos de história e participa do primeiro Natal Iluminado de Lagoa Formosa",
+          "Com transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao.",
+          "A transmissao esportiva profissional leva cada lance para a torcida de toda a regiao."
+        ]
+      }
+    }
   }
 ]
