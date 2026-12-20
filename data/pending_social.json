@@ -5231,56 +5231,5 @@
       }
     },
     "_priority_score": 66.0
-  },
-  {
-    "titulo": "Anya e Bond em cena da 4ª temporada de SPY x FAMILY",
-    "link": "https://ovicio.com.br/spy-x-family-revela-poster-do-novo-filme-e-previsao-de-estreia-da-4a-temporada/",
-    "fonte": "Ovicio",
-    "tema": "Esportes",
-    "resumo": "Durante o painel de SPY x FAMILY na Jump Festa 2027, foram divulgados pôster e novos detalhes sobre o segundo filme animado da franquia, que tem previsão de chegar aos cinemas japoneses no final de 2027.\n\nO autor do mangá original, Tatsuya Endo, ilustrou o pôster inédito. A descrição oficial informa: “Quando garotas de duas nações diferentes se encontram, uma aventura musical começa.” Confira o cartaz abaixo:\n\nAlém disso, foi revelado que a 4ª temporada estreia em outubro de 2027. Junto ao anúncio veio uma ilustração comemorativa por Satoshi Kadowaki, designer de personagens do anime. Confira abaixo:\n\nEm painel na CCXP26, a Crunchyroll havia confirmado o lançamento internacional da nova temporada. As três primeiras temporadas e o primeiro filme SPY x FAMILY – CÓDIGO: Branco (2023) encontram-se disponíveis no catálogo com legendas e dublagem em português.\n\nCom transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao.",
-    "imagem": "/assets/images/default.jpg",
-    "category": "esportes",
-    "editorial_score": 6,
-    "commercial_score": 10,
-    "instagram_score": 7,
-    "event_related": true,
-    "sports_related": true,
-    "regional": false,
-    "commercial_angle": "esporte",
-    "target_customer": [
-      "organizador de eventos"
-    ],
-    "suggested_service": [
-      "transmissao ao vivo",
-      "cobertura audiovisual",
-      "transmissao esportiva",
-      "producao multicamera"
-    ],
-    "generate_reel": true,
-    "generate_cta": true,
-    "event_name": "Festa 2027, foram divulgados pôster e novos",
-    "event_city": "",
-    "event_date": "",
-    "conteudo_social": {
-      "reel": {
-        "hook": "O crescimento dos eventos regionais está mudando a forma de viver a cultura.",
-        "script": "O crescimento dos eventos regionais está mudando a forma de viver a cultura. Com transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao. Hoje, o evento não precisa terminar no local: a transmissão ao vivo leva a experiência para quem está em casa.",
-        "caption": "Anya e Bond em cena da 4ª temporada de SPY x FAMILY\n\nDurante o painel de SPY x FAMILY na Jump Festa 2027, foram divulgados pôster e novos detalhes sobre o segundo filme animado da franquia, que tem previsão de chegar aos cinemas japoneses no final de 2027.\n\nA transmissao esportiva profissional leva cada lance para a torcida de toda a regiao.\n\n#PortalAoVivo #Noticias #PatosDeMinas #AltoParanai #TrianguloMineiro #MinasGerais #NoticiasRegionais #UltimaHora",
-        "cta": "A transmissao esportiva profissional leva cada lance para a torcida de toda a regiao."
-      },
-      "stories": [
-        "Anya e Bond em cena da 4ª temporada de SPY x FAMILY",
-        "Com transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao.",
-        "A transmissao esportiva profissional leva cada lance para a torcida de toda a regiao."
-      ],
-      "carousel": {
-        "title": "Anya e Bond em cena da 4ª temporada de SPY x FAMILY",
-        "slides": [
-          "Durante o painel de SPY x FAMILY na Jump Festa 2027, foram divulgados pôster e novos detalhes sobre o segundo filme animado da franquia, que tem previsão de chegar aos cinemas japoneses no final de 2027.",
-          "Com transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao.",
-          "A transmissao esportiva profissional leva cada lance para a torcida de toda a regiao."
-        ]
-      }
-    }
   }
 ]
