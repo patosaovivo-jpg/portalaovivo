@@ -25190,7 +25190,73 @@
       "contato_status": "",
       "ultima_contato": "",
       "prospecting_score": 6.3
+    },
+    "Festa 2027, foram divulgados pôster e novos||": {
+      "lead_score": 6.6,
+      "priority": "MEDIA",
+      "event_name": "Festa 2027, foram divulgados pôster e novos",
+      "event_type": "festa",
+      "city": "",
+      "event_date": "",
+      "days_until_event": null,
+      "event_timing": "futuro",
+      "organizer": "",
+      "estimated_audience": null,
+      "porte": "",
+      "recurring": false,
+      "edition": null,
+      "sponsors": [],
+      "sponsors_count": 0,
+      "source": "Ovicio",
+      "source_url": "https://ovicio.com.br/spy-x-family-revela-poster-do-novo-filme-e-previsao-de-estreia-da-4a-temporada/",
+      "commercial_angle": "esporte",
+      "suggested_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "transmissao esportiva",
+        "producao multicamera"
+      ],
+      "target_customer": [
+        "organizador de eventos"
+      ],
+      "commercial_score": 10,
+      "instagram_score": 7,
+      "transmission_opportunity": 10,
+      "status": "novo",
+      "updated_at": "2026-12-20T08:41:43.690219-03:00",
+      "detected_at": "2026-12-20T08:41:43.690219-03:00",
+      "lead_id": "lev-869d540ca2",
+      "event_id": "evt-ab557a6975",
+      "recurring_event": false,
+      "recurrence_pattern": "",
+      "previous_event_detected": false,
+      "organizer_type": "",
+      "organizer_source": "",
+      "organizer_url": "",
+      "sponsors_detected": false,
+      "sponsors_evidence": [],
+      "potential_client_type": [
+        "prefeitura",
+        "associacao",
+        "organizador de eventos"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "conteudo para redes sociais"
+      ],
+      "commercial_need": "Ampliar o alcance da festa para quem nao vai ao local e registrar a programacao.",
+      "contact_window": "monitorar",
+      "prospecting_priority": "monitorar",
+      "recommended_contact_window": "Monitorar (evento ainda distante ou sem data)",
+      "contact_reason": "Evento 'festa'.",
+      "suggested_outreach": "",
+      "contact_history": [],
+      "notes": "",
+      "contato_status": "",
+      "ultima_contato": "",
+      "prospecting_score": 5.7
     }
   },
-  "atualizado": "2026-12-20T00:39:23.023671-03:00"
+  "atualizado": "2026-12-20T08:41:49.598270-03:00"
 }
