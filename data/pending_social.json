@@ -5231,5 +5231,52 @@
       }
     },
     "_priority_score": 66.0
+  },
+  {
+    "titulo": "Homem é encontrado com vários ferimentos em área de matagal no bairro Babilônia, em Lagoa Formosa",
+    "link": "https://www.patos1.com.br/noticia/homem-e-encontrado-com-varios-ferimentos-em-area-de-matagal-no-bairro-babilonia-em-lagoa-formosa",
+    "fonte": "Patos 1",
+    "tema": "Local e Cidades",
+    "resumo": "Homem é encontrado com vários ferimentos em área de matagal no bairro Babilônia, em Lagoa Formosa\n\nVítima apresentava diversos ferimentos pelo corpo, incluindo cortes na cabeça e no rosto, além fratura em um dedo de uma das mãos.\n\nhomem de foi encontrado com diversas lesões pelo corpo em uma área de mata, no\n\nbairro Babilônia, em Lagoa Formosa, na tarde deste sábado (19/12). A vítima,\n\nCom transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao.",
+    "imagem": "/assets/images/default.jpg",
+    "category": "esportes",
+    "editorial_score": 7,
+    "commercial_score": 10,
+    "instagram_score": 8,
+    "event_related": false,
+    "sports_related": true,
+    "regional": true,
+    "commercial_angle": "esporte",
+    "target_customer": [],
+    "suggested_service": [
+      "transmissao esportiva",
+      "producao multicamera"
+    ],
+    "generate_reel": true,
+    "generate_cta": true,
+    "event_name": "",
+    "event_city": "",
+    "event_date": "",
+    "conteudo_social": {
+      "reel": {
+        "hook": "Todo mundo está comentando. E quem ainda não viu?",
+        "script": "Todo mundo está comentando. E quem ainda não viu? Com transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao. Hoje, o evento não precisa terminar no local: a transmissão ao vivo leva a experiência para quem está em casa.",
+        "caption": "Homem é encontrado com vários ferimentos em área de matagal no bairro Babilônia,\n\nHomem é encontrado com vários ferimentos em área de matagal no bairro Babilônia, em Lagoa Formosa\n\nA transmissao esportiva profissional leva cada lance para a torcida de toda a regiao.\n\n#PortalAoVivo #Noticias #PatosDeMinas #AltoParanai #TrianguloMineiro #MinasGerais #NoticiasRegionais #UltimaHora",
+        "cta": "A transmissao esportiva profissional leva cada lance para a torcida de toda a regiao."
+      },
+      "stories": [
+        "Homem é encontrado com vários ferimentos em área de matagal no bairro Babilônia,",
+        "Com transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao.",
+        "A transmissao esportiva profissional leva cada lance para a torcida de toda a regiao."
+      ],
+      "carousel": {
+        "title": "Homem é encontrado com vários ferimentos em área de matagal no bairro Babilônia,",
+        "slides": [
+          "Homem é encontrado com vários ferimentos em área de matagal no bairro Babilônia, em Lagoa Formosa",
+          "Com transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao.",
+          "A transmissao esportiva profissional leva cada lance para a torcida de toda a regiao."
+        ]
+      }
+    }
   }
 ]
