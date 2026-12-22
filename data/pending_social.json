@@ -5231,5 +5231,54 @@
       }
     },
     "_priority_score": 66.0
+  },
+  {
+    "titulo": "Princípio de incêndio atinge quarto de residência e mobiliza Corpo de Bombeiros em Lagoa Formosa",
+    "link": "https://www.patos1.com.br/noticia/principio-de-incendio-atinge-quarto-de-residencia-e-mobiliza-corpo-de-bombeiros-em-lagoa-formosa",
+    "fonte": "Patos 1",
+    "tema": "Local e Cidades",
+    "resumo": "Princípio de incêndio atinge quarto de residência e mobiliza Corpo de Bombeiros em Lagoa Formosa\n\nFogo começou em um colchão e ficou restrito a um dos cômodos do imóvel; moradora foi encaminhada ao hospital para avaliação médica\n\nCorpo de Bombeiros Militar atendeu a uma ocorrência de princípio de incêndio em\n\numa residência na tarde deste domingo (20/12), em Lagoa Formosa. As chamas\n\nA exposicao de marcas durante eventos ganha ainda mais forca quando a transmissao amplia o alcance para alem do publico presente.",
+    "imagem": "/assets/images/default.jpg",
+    "category": "marketing",
+    "editorial_score": 6,
+    "commercial_score": 8,
+    "instagram_score": 6,
+    "event_related": false,
+    "sports_related": false,
+    "regional": true,
+    "commercial_angle": "visibilidade",
+    "target_customer": [
+      "patrocinadores e marcas"
+    ],
+    "suggested_service": [
+      "transmissao com exposicao de patrocinadores",
+      "conteudo para redes sociais"
+    ],
+    "generate_reel": true,
+    "generate_cta": true,
+    "event_name": "",
+    "event_city": "",
+    "event_date": "",
+    "conteudo_social": {
+      "reel": {
+        "hook": "Todo mundo está comentando. E quem ainda não viu?",
+        "script": "Todo mundo está comentando. E quem ainda não viu? A exposicao de marcas durante eventos ganha ainda mais forca quando a transmissao amplia o alcance para alem do publico presente. Hoje, o evento não precisa terminar no local: a transmissão ao vivo leva a experiência para quem está em casa.",
+        "caption": "Princípio de incêndio atinge quarto de residência e mobiliza Corpo de Bombeiros \n\nPrincípio de incêndio atinge quarto de residência e mobiliza Corpo de Bombeiros em Lagoa Formosa\n\nSua marca pode ser vista por muito mais pessoas.\n\n#PortalAoVivo #Noticias #PatosDeMinas #AltoParanai #TrianguloMineiro #MinasGerais #NoticiasRegionais #UltimaHora",
+        "cta": "Sua marca pode ser vista por muito mais pessoas."
+      },
+      "stories": [
+        "Princípio de incêndio atinge quarto de residência e mobiliza Corpo de Bombeiros ",
+        "A exposicao de marcas durante eventos ganha ainda mais forca quando a transmissao amplia o alcance para alem do publico presente.",
+        "Sua marca pode ser vista por muito mais pessoas."
+      ],
+      "carousel": {
+        "title": "Princípio de incêndio atinge quarto de residência e mobiliza Corpo de Bombeiros ",
+        "slides": [
+          "Princípio de incêndio atinge quarto de residência e mobiliza Corpo de Bombeiros em Lagoa Formosa",
+          "A exposicao de marcas durante eventos ganha ainda mais forca quando a transmissao amplia o alcance para alem do publico presente.",
+          "Sua marca pode ser vista por muito mais pessoas."
+        ]
+      }
+    }
   }
 ]
