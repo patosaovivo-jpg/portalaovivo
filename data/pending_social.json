@@ -5335,5 +5335,61 @@
       }
     },
     "_priority_score": 68.0
+  },
+  {
+    "titulo": "Prefeita de Patos de Minas anuncia investimento de R$ 30 milhões para construção de nova ponte sobre o Rio Paranaíba",
+    "link": "https://www.patos1.com.br/noticia/prefeita-de-patos-de-minas-anuncia-investimento-de-r-30-milhoes-para-construcao-de-nova-ponte-sobre-o-rio-paranaiba",
+    "fonte": "Patos 1",
+    "tema": "Política",
+    "resumo": "Prefeita de Patos de Minas anuncia investimento de R$ 30 milhões para construção de nova ponte sobre o Rio Paranaíba\n\nA estrutura será erguida ao lado da tradicional Ponte do Arco, no final da Avenida Joaquim Fubá. Segundo a chefe do Executivo, os trabalhos já começaram com a etapa de análise de solo.\n\nPatos de Minas ganhará uma nova travessia sobre o Rio Paranaíba. O anúncio foi feito pela prefeita Sandra Gomes nesta segunda-feira, 21 de dezembro, por meio de um vídeo divulgado nas redes sociais. A nova ponte será construída ao lado da Ponte do Arco, no final da Avenida Joaquim Fubá, com um investimento estimado em R$ 30 milhões.\n\nDe acordo com a prefeita, o projeto é resultado de um diálogo amplo com diferentes setores e lideranças para viabilizar os recursos e a execução da obra:\n\nCom transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao.",
+    "imagem": "/assets/images/social-prefeita-de-patos-de-minas-anuncia-investimento-de-r-30-milh.jpg",
+    "category": "esportes",
+    "editorial_score": 8,
+    "commercial_score": 10,
+    "instagram_score": 9,
+    "event_related": true,
+    "sports_related": true,
+    "regional": true,
+    "commercial_angle": "esporte",
+    "target_customer": [
+      "prefeitura",
+      "camara municipal",
+      "ligas e clubes esportivos",
+      "organizadores de eventos empresariais",
+      "associacoes e sindicatos",
+      "organizador de eventos"
+    ],
+    "suggested_service": [
+      "transmissao ao vivo",
+      "cobertura audiovisual",
+      "transmissao esportiva",
+      "producao multicamera"
+    ],
+    "generate_reel": true,
+    "generate_cta": true,
+    "event_name": "Feira, 21 de dezembro, por meio de um vídeo",
+    "event_city": "Patos de Minas",
+    "event_date": "2027-12-21",
+    "conteudo_social": {
+      "reel": {
+        "hook": "O crescimento dos eventos regionais está mudando a forma de viver a cultura.",
+        "script": "O crescimento dos eventos regionais está mudando a forma de viver a cultura. Com transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao. Hoje, o evento não precisa terminar no local: a transmissão ao vivo leva a experiência para quem está em casa.",
+        "caption": "Prefeita de Patos de Minas anuncia investimento de R$ 30 milhões para construção\n\nPrefeita de Patos de Minas anuncia investimento de R$ 30 milhões para construção de nova ponte sobre o Rio Paranaíba\n\nSeu campeonato tambem pode ser acompanhado de qualquer lugar.\n\n#PortalAoVivo #Noticias #PatosDeMinas #AltoParanai #TrianguloMineiro #MinasGerais #NoticiasRegionais #UltimaHora",
+        "cta": "Seu campeonato tambem pode ser acompanhado de qualquer lugar."
+      },
+      "stories": [
+        "Prefeita de Patos de Minas anuncia investimento de R$ 30 milhões para construção",
+        "Com transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao.",
+        "Seu campeonato tambem pode ser acompanhado de qualquer lugar."
+      ],
+      "carousel": {
+        "title": "Prefeita de Patos de Minas anuncia investimento de R$ 30 milhões para construção",
+        "slides": [
+          "Prefeita de Patos de Minas anuncia investimento de R$ 30 milhões para construção de nova ponte sobre o Rio Paranaíba",
+          "Com transmissao esportiva profissional, cada lance, analise e emocao da partida chegam para quem nao consegue ir ao estadio - ampliando o alcance e o valor da competicao.",
+          "Seu campeonato tambem pode ser acompanhado de qualquer lugar."
+        ]
+      }
+    }
   }
 ]
