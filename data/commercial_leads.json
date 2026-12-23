@@ -25884,7 +25884,75 @@
       "contato_status": "",
       "ultima_contato": "",
       "prospecting_score": 6.2
+    },
+    "Feira 23/12, por volta das 00h50min||2026-12-23": {
+      "lead_score": 5.7,
+      "priority": "BAIXA",
+      "event_name": "Feira 23/12, por volta das 00h50min",
+      "event_type": "feira",
+      "city": "",
+      "event_date": "2026-12-23",
+      "days_until_event": 0,
+      "event_timing": "hoje",
+      "organizer": "",
+      "estimated_audience": 29,
+      "porte": "pequeno",
+      "recurring": false,
+      "edition": null,
+      "sponsors": [],
+      "sponsors_count": 0,
+      "source": "Patrocinio Online",
+      "source_url": "https://www.patrocinioonline.com.br/noticias/motorista-morre-e-29-pessoas-ficam-feridas-apos-onibus-capotar-e-cair-em-ribanceira-na-mgc-135",
+      "commercial_angle": "alcance",
+      "suggested_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "transmissao esportiva",
+        "producao multicamera"
+      ],
+      "target_customer": [
+        "organizador de eventos"
+      ],
+      "commercial_score": 8,
+      "instagram_score": 6,
+      "transmission_opportunity": 9,
+      "status": "novo",
+      "updated_at": "2026-12-23T15:45:37.111611-03:00",
+      "detected_at": "2026-12-23T15:45:37.111611-03:00",
+      "lead_id": "lev-786732649d",
+      "event_id": "evt-19b3eb8bc3",
+      "recurring_event": false,
+      "recurrence_pattern": "",
+      "previous_event_detected": false,
+      "organizer_type": "",
+      "organizer_source": "",
+      "organizer_url": "",
+      "sponsors_detected": false,
+      "sponsors_evidence": [],
+      "potential_client_type": [
+        "organizador de feiras",
+        "associacao",
+        "sindicato",
+        "empresa"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "entrevistas",
+        "exposicao de patrocinadores"
+      ],
+      "commercial_need": "Mostrar os expositores para um publico maior que o da visita presencial.",
+      "contact_window": "urgente",
+      "prospecting_priority": "muito_urgente",
+      "recommended_contact_window": "Urgente — contactar imediatamente (a menos de 20 dias)",
+      "contact_reason": "Evento 'feira', público estimado de 29 pessoas, faltam 0 dias.",
+      "suggested_outreach": "",
+      "contact_history": [],
+      "notes": "",
+      "contato_status": "",
+      "ultima_contato": "",
+      "prospecting_score": 5.3
     }
   },
-  "atualizado": "2026-12-23T06:36:03.596549-03:00"
+  "atualizado": "2026-12-23T15:45:42.390864-03:00"
 }

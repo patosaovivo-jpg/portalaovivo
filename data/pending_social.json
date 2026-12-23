@@ -5391,5 +5391,56 @@
         ]
       }
     }
+  },
+  {
+    "titulo": "Acidente Motorista morre e 29 pessoas ficam feridas após ônibus capotar e cair em ribanceira na MGC-135 há 2 horas",
+    "link": "https://www.patrocinioonline.com.br/noticias/motorista-morre-e-29-pessoas-ficam-feridas-apos-onibus-capotar-e-cair-em-ribanceira-na-mgc-135",
+    "fonte": "Patrocinio Online",
+    "tema": "Geral",
+    "resumo": "Com informações e fotos do Corpo de Bombeiros\n\nOs militares do Corpo de Bombeiros, equipes do SAMU, da Polícia Militar, da Polícia Civil e da concessionária Ecovias foram acionados para uma ocorrência de capotamento de ônibus na madrugada desta quarta-feira 23/12, por volta das 00h50min, na MGC-135, km 513, próximo ao município de Buenópolis (MG).\n\nSegundo os bombeiros, no local, foi constatado um grave acidente envolvendo um ônibus que saiu da cidade de São Paulo (SP) com destino às cidades de Jequié (BA) e Itagi (BA). O veículo saiu da pista e caiu em uma ribanceira de aproximadamente oito metros de altura.\n\nInicialmente, foi constatado que o ônibus transportava 51 pessoas, sendo 49 passageiros e dois condutores. Um dos motoristas, identificado pelas iniciais J. R. N., de 59 anos, morreu no local e ficou preso às ferragens.\n\nPara quem nao consegue estar no local, uma transmissao ao vivo amplia o alcance do evento e permite acompanhar a programacao de qualquer lugar.",
+    "imagem": "/assets/images/social-acidente-motorista-morre-e-29-pessoas-ficam-feridas-aps-nibu.jpg",
+    "category": "eventos",
+    "editorial_score": 6,
+    "commercial_score": 8,
+    "instagram_score": 6,
+    "event_related": true,
+    "sports_related": false,
+    "regional": false,
+    "commercial_angle": "alcance",
+    "target_customer": [
+      "organizador de eventos"
+    ],
+    "suggested_service": [
+      "transmissao ao vivo",
+      "cobertura audiovisual",
+      "transmissao esportiva",
+      "producao multicamera"
+    ],
+    "generate_reel": true,
+    "generate_cta": true,
+    "event_name": "Feira 23/12, por volta das 00h50min",
+    "event_city": "",
+    "event_date": "2026-12-23",
+    "conteudo_social": {
+      "reel": {
+        "hook": "O crescimento dos eventos regionais está mudando a forma de viver a cultura.",
+        "script": "O crescimento dos eventos regionais está mudando a forma de viver a cultura. Para quem nao consegue estar no local, uma transmissao ao vivo amplia o alcance do evento e permite acompanhar a programacao de qualquer lugar. Hoje, o evento não precisa terminar no local: a transmissão ao vivo leva a experiência para quem está em casa.",
+        "caption": "Acidente Motorista morre e 29 pessoas ficam feridas após ônibus capotar e cair e\n\nCom informações e fotos do Corpo de Bombeiros\n\nSeu evento pode chegar muito alem do publico presente.\n\n#PortalAoVivo #Noticias #PatosDeMinas #AltoParanai #TrianguloMineiro #MinasGerais #NoticiasRegionais #UltimaHora",
+        "cta": "Seu evento pode chegar muito alem do publico presente."
+      },
+      "stories": [
+        "Acidente Motorista morre e 29 pessoas ficam feridas após ônibus capotar e cair e",
+        "Para quem nao consegue estar no local, uma transmissao ao vivo amplia o alcance do evento e permite acompanhar a programacao de qualquer lugar.",
+        "Seu evento pode chegar muito alem do publico presente."
+      ],
+      "carousel": {
+        "title": "Acidente Motorista morre e 29 pessoas ficam feridas após ônibus capotar e cair e",
+        "slides": [
+          "Com informações e fotos do Corpo de Bombeiros",
+          "Para quem nao consegue estar no local, uma transmissao ao vivo amplia o alcance do evento e permite acompanhar a programacao de qualquer lugar.",
+          "Seu evento pode chegar muito alem do publico presente."
+        ]
+      }
+    }
   }
 ]
