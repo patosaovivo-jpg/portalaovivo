@@ -26103,7 +26103,76 @@
       "contato_status": "",
       "ultima_contato": "",
       "prospecting_score": 5.5
+    },
+    "Feira (23) após perder o controle da direção|Patos de Minas|": {
+      "lead_score": 5.4,
+      "priority": "BAIXA",
+      "event_name": "Feira (23) após perder o controle da direção",
+      "event_type": "feira",
+      "city": "Patos de Minas",
+      "event_date": "",
+      "days_until_event": null,
+      "event_timing": "passado",
+      "organizer": "Clube Notícia",
+      "estimated_audience": null,
+      "porte": "",
+      "recurring": false,
+      "edition": null,
+      "sponsors": [],
+      "sponsors_count": 0,
+      "source": "Patos 1",
+      "source_url": "https://www.patos1.com.br/noticia/motociclista-cai-de-cerca-de-seis-metros-no-corrego-do-monjolo-apos-perder-o-controle-na-avenida-fatima-porto",
+      "commercial_angle": "alcance",
+      "suggested_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual"
+      ],
+      "target_customer": [
+        "ligas e clubes esportivos",
+        "associacoes e sindicatos",
+        "organizador de eventos"
+      ],
+      "commercial_score": 8,
+      "instagram_score": 7,
+      "transmission_opportunity": 9,
+      "status": "novo",
+      "updated_at": "2026-12-24T06:56:53.286042-03:00",
+      "detected_at": "2026-12-24T06:56:53.286042-03:00",
+      "lead_id": "lev-3bd8d93ac8",
+      "event_id": "evt-9e6e77977f",
+      "recurring_event": false,
+      "recurrence_pattern": "",
+      "previous_event_detected": false,
+      "organizer_type": "clube esportivo",
+      "organizer_source": "Citado na notícia de Patos 1",
+      "organizer_url": "",
+      "sponsors_detected": false,
+      "sponsors_evidence": [],
+      "potential_client_type": [
+        "clube esportivo",
+        "organizador de feiras",
+        "associacao",
+        "sindicato",
+        "empresa"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "entrevistas",
+        "exposicao de patrocinadores"
+      ],
+      "commercial_need": "Mostrar os expositores para um publico maior que o da visita presencial.",
+      "contact_window": "nao_prospectar",
+      "prospecting_priority": "monitorar",
+      "recommended_contact_window": "Não prospectar para transmissão (evento já aconteceu)",
+      "contact_reason": "Evento 'feira', em patos de minas, evento já realizado, organizador em evidência.",
+      "suggested_outreach": "",
+      "contact_history": [],
+      "notes": "",
+      "contato_status": "",
+      "ultima_contato": "",
+      "prospecting_score": 5.4
     }
   },
-  "atualizado": "2026-12-23T22:15:31.758062-03:00"
+  "atualizado": "2026-12-24T06:57:02.732416-03:00"
 }
