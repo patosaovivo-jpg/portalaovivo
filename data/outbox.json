@@ -110,6 +110,33 @@
       "_displayed": false
     },
     {
+      "lead_id": "lev-628b080758",
+      "event_id": "evt-1fe20bd322",
+      "event_name": "Feira (23)",
+      "city": "Patos de Minas",
+      "days_until_event": 7,
+      "event_timing": "em_breve",
+      "prospecting_priority": "urgente",
+      "contact_window": "urgente",
+      "potential_client_type": [
+        "clube esportivo"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "entrevistas",
+        "exposicao de patrocinadores"
+      ],
+      "lead_score": 8.0,
+      "prospecting_score": 8.5,
+      "rascunho": "Ola! Vimos a noticia sobre Feira (23) em Patos de Minas. O Portal Ao Vivo faz transmissao esportiva multicamera, levando o jogo para a torcida que nao pode ir ao estadio. Podemos conversar?",
+      "status": "pendente",
+      "enviado_em": "",
+      "aprovado_em": "",
+      "observacao": "",
+      "_displayed": false
+    },
+    {
       "lead_id": "lev-efa68d777e",
       "event_id": "evt-f7a99b7fc9",
       "event_name": "Primeiro Pedal do Mel",

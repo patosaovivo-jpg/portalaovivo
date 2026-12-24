@@ -2,19 +2,19 @@
 
 > Gerado automaticamente pelo pipeline. `suggested_outreach` é **rascunho** — nada é enviado automaticamente.
 
-**Leads ativos:** 379  
+**Leads ativos:** 381  
 
 ## Agenda de contato
 
 | Prioridade | Quantidade |
 |---|---|
 | muito_urgente | 34 |
-| urgente | 114 |
+| urgente | 116 |
 | alto | 6 |
 | médio | 1 |
 | baixo | 3 |
 | monitorar | 221 |
-| **Total** | **379** |
+| **Total** | **381** |
 
 ## Prioridade de hoje
 
@@ -22,22 +22,22 @@
    - Motivo: Evento 'festival', faltam 1 dias.
 2. **Feira (7), depois** [Patos de Minas] — janela `urgente`, prioridade `urgente`, faltam 5 dias, score 7.3.
    - Motivo: Evento 'feira', em patos de minas, faltam 5 dias.
-3. **Notícias Fique por dentro das novidades Ver mais** [São Gonçalo do Abaeté] — janela `muito_tarde`, prioridade `urgente`, faltam 2 dias, score 8.0.
+3. **Feira de 08:00 às 11:00 e 13:00 às 17:00hs** [Guimarânia] — janela `urgente`, prioridade `urgente`, faltam 5 dias, score 8.1.
+   - Motivo: Evento 'feira', em guimarânia, faltam 5 dias, organizador em evidência.
+4. **Notícias Fique por dentro das novidades Ver mais** [São Gonçalo do Abaeté] — janela `muito_tarde`, prioridade `urgente`, faltam 2 dias, score 8.0.
    - Motivo: Em são gonçalo do abaeté, faltam 2 dias, organizador em evidência.
-4. **Feira (9)** [Alto Paranaíba] — janela `urgente`, prioridade `urgente`, faltam 7 dias, score 7.3.
+5. **Feira (9)** [Alto Paranaíba] — janela `urgente`, prioridade `urgente`, faltam 7 dias, score 7.3.
    - Motivo: Evento 'feira', em alto paranaíba, faltam 7 dias.
-5. **Festival Gastronômico** [Lagoa Formosa] — janela `urgente`, prioridade `muito_urgente`, faltam 0 dias, score 7.0.
+6. **Festival Gastronômico** [Lagoa Formosa] — janela `urgente`, prioridade `muito_urgente`, faltam 0 dias, score 7.0.
    - Motivo: Evento 'festival', em lagoa formosa, faltam 0 dias, organizador em evidência.
-6. **Encontro Técnico de Silagem** [Patos de Minas] — janela `urgente`, prioridade `urgente`, faltam 6 dias, score 7.3.
+7. **Encontro Técnico de Silagem** [Patos de Minas] — janela `urgente`, prioridade `urgente`, faltam 6 dias, score 7.3.
    - Motivo: Evento 'encontro cultural', em patos de minas, faltam 6 dias.
-7. **Prefeitura realiza 2º Feirão de Empregos com mais de mil vag** [Patos de Minas] — janela `urgente`, prioridade `urgente`, faltam 3 dias, score 8.1.
+8. **Prefeitura realiza 2º Feirão de Empregos com mais de mil vag** [Patos de Minas] — janela `urgente`, prioridade `urgente`, faltam 3 dias, score 8.1.
    - Motivo: Evento 'feira', em patos de minas, faltam 3 dias, organizador em evidência.
-8. **Inscrições para jurados voluntários do Tribunal do Júri em P** [Patos de Minas] — janela `urgente`, prioridade `urgente`, faltam 3 dias, score 7.4.
+9. **Inscrições para jurados voluntários do Tribunal do Júri em P** [Patos de Minas] — janela `urgente`, prioridade `urgente`, faltam 3 dias, score 7.4.
    - Motivo: Em patos de minas, faltam 3 dias.
-9. **Feira (09)** [Varjão de Minas] — janela `urgente`, prioridade `urgente`, faltam 5 dias, score 8.1.
+10. **Feira (09)** [Varjão de Minas] — janela `urgente`, prioridade `urgente`, faltam 5 dias, score 8.1.
    - Motivo: Evento 'feira', em varjão de minas, faltam 5 dias, organizador em evidência.
-10. **Feira, 11/09/2026, por volta das 09h10min** [Patrocínio] — janela `urgente`, prioridade `muito_urgente`, faltam 0 dias, score 6.0.
-   - Motivo: Evento 'feira', em patrocínio, faltam 0 dias.
 
 ## Perdendo o timing
 
