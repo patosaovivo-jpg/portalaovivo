@@ -2,7 +2,7 @@
 
 > Gerado automaticamente pelo pipeline. `suggested_outreach` é **rascunho** — nada é enviado automaticamente.
 
-**Leads ativos:** 392  
+**Leads ativos:** 393  
 
 ## Agenda de contato
 
@@ -13,8 +13,8 @@
 | alto | 6 |
 | médio | 1 |
 | baixo | 3 |
-| monitorar | 228 |
-| **Total** | **392** |
+| monitorar | 229 |
+| **Total** | **393** |
 
 ## Prioridade de hoje
 
