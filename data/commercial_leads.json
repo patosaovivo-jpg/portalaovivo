@@ -362,7 +362,7 @@
       "instagram_score": 7,
       "transmission_opportunity": 9,
       "status": "novo",
-      "updated_at": "2026-12-23T22:15:21.892985-03:00",
+      "updated_at": "2026-12-26T14:23:28.354938-03:00",
       "detected_at": "2026-09-09T15:23:42.248109-03:00",
       "lead_id": "lev-6116031049",
       "event_id": "evt-9a7f8bc369",
@@ -403,6 +403,11 @@
           "source_url": "https://guimarania.mg.gov.br/noticias/o-turismo-do-cerrado-mineiro-escreveu-mais-um-capitulo-da-sua-historia",
           "fonte": "Prefeitura de Guimarania",
           "detected_at": "2026-12-23T22:15:21.892985-03:00"
+        },
+        {
+          "source_url": "https://guimarania.mg.gov.br/noticias/secretaria-municipal-de-saude-esteve-na-empresa-suply-atendendo-a-uma-solicitacao-da-propria-empresa-para-realizar-uma-importante-acao-de-vacinacao-junto-aos-seus-colaboradores",
+          "fonte": "Prefeitura de Guimarania",
+          "detected_at": "2026-12-26T14:23:28.354938-03:00"
         }
       ]
     },
@@ -26934,7 +26939,73 @@
       "contato_status": "",
       "ultima_contato": "",
       "prospecting_score": 5.4
+    },
+    "Feira 25/12, por volta das 18h49min||2027-12-25": {
+      "lead_score": 5.5,
+      "priority": "BAIXA",
+      "event_name": "Feira 25/12, por volta das 18h49min",
+      "event_type": "feira",
+      "city": "",
+      "event_date": "2027-12-25",
+      "days_until_event": 364,
+      "event_timing": "futuro",
+      "organizer": "",
+      "estimated_audience": null,
+      "porte": "",
+      "recurring": false,
+      "edition": null,
+      "sponsors": [],
+      "sponsors_count": 0,
+      "source": "Patrocinio Online",
+      "source_url": "https://www.patrocinioonline.com.br/noticias/idoso-morre-apos-ser-atacado-pelo-proprio-cao-ao-tentar-resgata-lo-depois-que-animal-fugiu-por-portao-deixado-aberto",
+      "commercial_angle": "alcance",
+      "suggested_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual"
+      ],
+      "target_customer": [
+        "organizador de eventos"
+      ],
+      "commercial_score": 8,
+      "instagram_score": 6,
+      "transmission_opportunity": 9,
+      "status": "novo",
+      "updated_at": "2026-12-26T14:23:26.227651-03:00",
+      "detected_at": "2026-12-26T14:23:26.227651-03:00",
+      "lead_id": "lev-1cde93fd91",
+      "event_id": "evt-25929a0e26",
+      "recurring_event": false,
+      "recurrence_pattern": "",
+      "previous_event_detected": false,
+      "organizer_type": "",
+      "organizer_source": "",
+      "organizer_url": "",
+      "sponsors_detected": false,
+      "sponsors_evidence": [],
+      "potential_client_type": [
+        "organizador de feiras",
+        "associacao",
+        "sindicato",
+        "empresa"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "entrevistas",
+        "exposicao de patrocinadores"
+      ],
+      "commercial_need": "Mostrar os expositores para um publico maior que o da visita presencial.",
+      "contact_window": "monitorar",
+      "prospecting_priority": "monitorar",
+      "recommended_contact_window": "Monitorar (evento ainda distante ou sem data)",
+      "contact_reason": "Evento 'feira', faltam 364 dias.",
+      "suggested_outreach": "",
+      "contact_history": [],
+      "notes": "",
+      "contato_status": "",
+      "ultima_contato": "",
+      "prospecting_score": 5.0
     }
   },
-  "atualizado": "2026-12-26T06:30:52.530460-03:00"
+  "atualizado": "2026-12-26T14:23:37.138910-03:00"
 }
