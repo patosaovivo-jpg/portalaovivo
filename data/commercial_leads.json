@@ -27005,7 +27005,78 @@
       "contato_status": "",
       "ultima_contato": "",
       "prospecting_score": 5.0
+    },
+    "Tentativa de homicídio Morador encontra suspeito “nu” no qua|Patrocínio|2027-12-26": {
+      "lead_score": 6.6,
+      "priority": "MEDIA",
+      "event_name": "Tentativa de homicídio Morador encontra suspeito “nu” no qua",
+      "event_type": "encontro cultural",
+      "city": "Patrocínio",
+      "event_date": "2027-12-26",
+      "days_until_event": 364,
+      "event_timing": "futuro",
+      "organizer": "",
+      "estimated_audience": null,
+      "porte": "",
+      "recurring": false,
+      "edition": null,
+      "sponsors": [],
+      "sponsors_count": 0,
+      "source": "Patrocinio Online",
+      "source_url": "https://www.patrocinioonline.com.br/noticias/morador-encontra-suspeito-nu-no-quarto-do-casal-e-consumindo-bebidas-alcoolicas-apos-retornar-de-clube-e-o-atinge-com-golpe-de-foice",
+      "commercial_angle": "esporte",
+      "suggested_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "transmissao esportiva",
+        "producao multicamera",
+        "transmissao com exposicao de patrocinadores",
+        "conteudo para redes sociais"
+      ],
+      "target_customer": [
+        "ligas e clubes esportivos",
+        "patrocinadores e marcas",
+        "associacoes e sindicatos",
+        "organizador de eventos"
+      ],
+      "commercial_score": 10,
+      "instagram_score": 8,
+      "transmission_opportunity": 10,
+      "status": "novo",
+      "updated_at": "2026-12-27T01:18:07.756746-03:00",
+      "detected_at": "2026-12-27T01:18:07.756746-03:00",
+      "lead_id": "lev-1d5ff27f96",
+      "event_id": "evt-1ebac090d0",
+      "recurring_event": false,
+      "recurrence_pattern": "",
+      "previous_event_detected": false,
+      "organizer_type": "",
+      "organizer_source": "",
+      "organizer_url": "",
+      "sponsors_detected": false,
+      "sponsors_evidence": [],
+      "potential_client_type": [
+        "prefeitura",
+        "secretaria municipal",
+        "produtor de eventos"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "conteudo para redes sociais"
+      ],
+      "commercial_need": "Registrar e divulgar a programacao cultural para a regiao.",
+      "contact_window": "monitorar",
+      "prospecting_priority": "monitorar",
+      "recommended_contact_window": "Monitorar (evento ainda distante ou sem data)",
+      "contact_reason": "Evento 'encontro cultural', em patrocínio, faltam 364 dias.",
+      "suggested_outreach": "",
+      "contact_history": [],
+      "notes": "",
+      "contato_status": "",
+      "ultima_contato": "",
+      "prospecting_score": 5.5
     }
   },
-  "atualizado": "2026-12-26T18:31:42.561410-03:00"
+  "atualizado": "2026-12-27T01:18:12.971107-03:00"
 }
