@@ -727,6 +727,33 @@
       "aprovado_em": "",
       "observacao": "",
       "_displayed": false
+    },
+    {
+      "lead_id": "lev-3ac78f8404",
+      "event_id": "evt-4515987d0a",
+      "event_name": "Feira, a visita da Deputada Estadual Maria Clara",
+      "city": "Guimarânia",
+      "days_until_event": 7,
+      "event_timing": "em_breve",
+      "prospecting_priority": "urgente",
+      "contact_window": "urgente",
+      "potential_client_type": [
+        "prefeitura"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "entrevistas",
+        "exposicao de patrocinadores"
+      ],
+      "lead_score": 8.4,
+      "prospecting_score": 8.3,
+      "rascunho": "Ola! Vimos a noticia sobre Feira, a visita da Deputada Estadual Maria Clara em Guimarânia. O Portal Ao Vivo transmite eventos ao vivo e produz cobertura audiovisual, levando a programacao para quem nao pode ir ao local e ampliando a visibilidade dos patrocinadores. Podemos conversar sobre uma transmissao para esse evento?",
+      "status": "pendente",
+      "enviado_em": "",
+      "aprovado_em": "",
+      "observacao": "",
+      "_displayed": false
     }
   ]
 }
