@@ -27771,7 +27771,76 @@
       "contato_status": "",
       "ultima_contato": "",
       "prospecting_score": 4.8
+    },
+    "Feira (29/12)|Patrocínio|2027-12-29": {
+      "lead_score": 6.1,
+      "priority": "MEDIA",
+      "event_name": "Feira (29/12)",
+      "event_type": "feira",
+      "city": "Patrocínio",
+      "event_date": "2027-12-29",
+      "days_until_event": 364,
+      "event_timing": "futuro",
+      "organizer": "",
+      "estimated_audience": null,
+      "porte": "",
+      "recurring": false,
+      "edition": null,
+      "sponsors": [],
+      "sponsors_count": 0,
+      "source": "Patrocinio Online",
+      "source_url": "https://www.patrocinioonline.com.br/noticias/veiculo-cai-em-represa-na-regiao-de-barra-do-salitre-e-mobiliza-equipe-dos-bombeiros-que-retira-o-carro-com-auxilio-de-trator",
+      "commercial_angle": "alcance",
+      "suggested_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "transmissao com exposicao de patrocinadores",
+        "conteudo para redes sociais"
+      ],
+      "target_customer": [
+        "patrocinadores e marcas",
+        "organizador de eventos"
+      ],
+      "commercial_score": 8,
+      "instagram_score": 7,
+      "transmission_opportunity": 9,
+      "status": "novo",
+      "updated_at": "2026-12-30T10:42:39.184140-03:00",
+      "detected_at": "2026-12-30T10:42:39.184140-03:00",
+      "lead_id": "lev-81beaa9684",
+      "event_id": "evt-7e7d398267",
+      "recurring_event": false,
+      "recurrence_pattern": "",
+      "previous_event_detected": false,
+      "organizer_type": "",
+      "organizer_source": "",
+      "organizer_url": "",
+      "sponsors_detected": false,
+      "sponsors_evidence": [],
+      "potential_client_type": [
+        "organizador de feiras",
+        "associacao",
+        "sindicato",
+        "empresa"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual",
+        "entrevistas",
+        "exposicao de patrocinadores"
+      ],
+      "commercial_need": "Mostrar os expositores para um publico maior que o da visita presencial.",
+      "contact_window": "monitorar",
+      "prospecting_priority": "monitorar",
+      "recommended_contact_window": "Monitorar (evento ainda distante ou sem data)",
+      "contact_reason": "Evento 'feira', em patrocínio, faltam 364 dias.",
+      "suggested_outreach": "",
+      "contact_history": [],
+      "notes": "",
+      "contato_status": "",
+      "ultima_contato": "",
+      "prospecting_score": 5.4
     }
   },
-  "atualizado": "2026-12-30T01:57:13.617779-03:00"
+  "atualizado": "2026-12-30T10:42:42.745443-03:00"
 }
