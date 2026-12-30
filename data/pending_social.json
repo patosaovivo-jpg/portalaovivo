@@ -5643,57 +5643,8 @@
           "Seu evento pode chegar muito alem do publico presente."
         ]
       }
-    }
-  },
-  {
-    "titulo": "Últimas doses da vacina contra a Influenza!",
-    "link": "https://guimarania.mg.gov.br/noticias/ultimas-doses-da-vacina-contra-a-influenza",
-    "fonte": "Prefeitura de Guimarania",
-    "tema": "Política",
-    "resumo": "Últimas doses da vacina contra a Influenza!\n\nA vacinação contra a gripe está disponível para todos os públicos nas unidades de saúde de Guimarânia.\n\nProcure a unidade mais próxima de você e garanta essa proteção. Vacinar é um gesto simples que protege você, sua família e toda a comunidade.\n\n📌 Leve seu cartão de vacinas e CPF ou Cartão SUS.\n\nPara quem nao consegue estar no local, uma transmissao ao vivo amplia o alcance do evento e permite acompanhar a programacao de qualquer lugar.",
-    "imagem": "/assets/images/social-ltimas-doses-da-vacina-contra-a-influenza.jpg",
-    "category": "eventos",
-    "editorial_score": 8,
-    "commercial_score": 8,
-    "instagram_score": 7,
-    "event_related": true,
-    "sports_related": false,
-    "regional": true,
-    "commercial_angle": "alcance",
-    "target_customer": [
-      "prefeitura",
-      "organizador de eventos"
-    ],
-    "suggested_service": [
-      "transmissao ao vivo",
-      "cobertura audiovisual"
-    ],
-    "generate_reel": true,
-    "generate_cta": true,
-    "event_name": "Feira de 08:00 às 11:00 e 13:00 às 17:00hs",
-    "event_city": "Guimarânia",
-    "event_date": "",
-    "conteudo_social": {
-      "reel": {
-        "hook": "O crescimento dos eventos regionais está mudando a forma de viver a cultura.",
-        "script": "O crescimento dos eventos regionais está mudando a forma de viver a cultura. Para quem nao consegue estar no local, uma transmissao ao vivo amplia o alcance do evento e permite acompanhar a programacao de qualquer lugar. Hoje, o evento não precisa terminar no local: a transmissão ao vivo leva a experiência para quem está em casa.",
-        "caption": "Últimas doses da vacina contra a Influenza!\n\nÚltimas doses da vacina contra a Influenza!\n\nSeu evento pode chegar muito alem do publico presente.\n\n#PortalAoVivo #Noticias #PatosDeMinas #AltoParanai #TrianguloMineiro #MinasGerais #NoticiasRegionais #UltimaHora",
-        "cta": "Seu evento pode chegar muito alem do publico presente."
-      },
-      "stories": [
-        "Últimas doses da vacina contra a Influenza!",
-        "Para quem nao consegue estar no local, uma transmissao ao vivo amplia o alcance do evento e permite acompanhar a programacao de qualquer lugar.",
-        "Seu evento pode chegar muito alem do publico presente."
-      ],
-      "carousel": {
-        "title": "Últimas doses da vacina contra a Influenza!",
-        "slides": [
-          "Últimas doses da vacina contra a Influenza!",
-          "Para quem nao consegue estar no local, uma transmissao ao vivo amplia o alcance do evento e permite acompanhar a programacao de qualquer lugar.",
-          "Seu evento pode chegar muito alem do publico presente."
-        ]
-      }
-    }
+    },
+    "_priority_score": 60.0
   },
   {
     "titulo": "Em Destaque Depois do Natal, Monte Carmelo bateu 39,1°C e teve o dia mais quente do ano No mesmo 26 de dezembro de 2025, a estação do DMAE tinha marcado 37,1°C. Desta vez, foram sete dias seguidos com",
@@ -5746,6 +5697,7 @@
           "Seu evento pode chegar muito alem do publico presente."
         ]
       }
-    }
+    },
+    "_priority_score": 64.0
   }
 ]
