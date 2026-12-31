@@ -2,7 +2,7 @@
 
 > Gerado automaticamente pelo pipeline. `suggested_outreach` é **rascunho** — nada é enviado automaticamente.
 
-**Leads ativos:** 406  
+**Leads ativos:** 409  
 
 ## Agenda de contato
 
@@ -13,8 +13,8 @@
 | alto | 6 |
 | médio | 1 |
 | baixo | 3 |
-| monitorar | 240 |
-| **Total** | **406** |
+| monitorar | 243 |
+| **Total** | **409** |
 
 ## Prioridade de hoje
 
@@ -22,7 +22,7 @@
    - Motivo: Evento 'festival', faltam 1 dias.
 2. **Feira (7), depois** [Patos de Minas] — janela `urgente`, prioridade `urgente`, faltam 5 dias, score 7.3.
    - Motivo: Evento 'feira', em patos de minas, faltam 5 dias.
-3. **Feira de 08:00 às 11:00 e 13:00 às 17:00hs** [Guimarânia] — janela `urgente`, prioridade `urgente`, faltam 5 dias, score 8.1.
+3. **Feira de 08:00 às 11:00 e 13:00 às 17:00hs** [Guimarânia] — janela `urgente`, prioridade `urgente`, faltam 5 dias, score 8.4.
    - Motivo: Evento 'feira', em guimarânia, faltam 5 dias, organizador em evidência.
 4. **Notícias Fique por dentro das novidades Ver mais** [São Gonçalo do Abaeté] — janela `muito_tarde`, prioridade `urgente`, faltam 2 dias, score 8.0.
    - Motivo: Em são gonçalo do abaeté, faltam 2 dias, organizador em evidência.
