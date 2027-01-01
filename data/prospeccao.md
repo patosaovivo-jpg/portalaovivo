@@ -2,19 +2,19 @@
 
 > Gerado automaticamente pelo pipeline. `suggested_outreach` é **rascunho** — nada é enviado automaticamente.
 
-**Leads ativos:** 417  
+**Leads ativos:** 419  
 
 ## Agenda de contato
 
 | Prioridade | Quantidade |
 |---|---|
 | muito_urgente | 36 |
-| urgente | 122 |
-| alto | 6 |
+| urgente | 123 |
+| alto | 7 |
 | médio | 1 |
 | baixo | 3 |
 | monitorar | 249 |
-| **Total** | **417** |
+| **Total** | **419** |
 
 ## Prioridade de hoje
 
