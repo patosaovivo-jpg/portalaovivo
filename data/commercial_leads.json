@@ -29072,7 +29072,68 @@
       "contato_status": "",
       "ultima_contato": "",
       "prospecting_score": 7.2
+    },
+    "Novo salário mínimo||2027-12-23": {
+      "lead_score": 5.5,
+      "priority": "BAIXA",
+      "event_name": "Novo salário mínimo",
+      "event_type": "",
+      "city": "",
+      "event_date": "2027-12-23",
+      "days_until_event": 355,
+      "event_timing": "futuro",
+      "organizer": "",
+      "estimated_audience": null,
+      "porte": "",
+      "recurring": true,
+      "edition": null,
+      "sponsors": [],
+      "sponsors_count": 0,
+      "source": "Patos 1",
+      "source_url": "https://www.patos1.com.br/noticia/novo-salario-minimo-sera-de-r-1-743-a-partir-de-1o-de-janeiro-de-2027",
+      "commercial_angle": "alcance",
+      "suggested_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual"
+      ],
+      "target_customer": [
+        "organizador de eventos"
+      ],
+      "commercial_score": 8,
+      "instagram_score": 6,
+      "transmission_opportunity": 9,
+      "status": "novo",
+      "updated_at": "2027-01-02T16:56:48.939333-03:00",
+      "detected_at": "2027-01-02T16:56:48.939333-03:00",
+      "lead_id": "lev-21c8c2ed2f",
+      "event_id": "evt-1e6165b7ea",
+      "recurring_event": true,
+      "recurrence_pattern": "recorrente",
+      "previous_event_detected": false,
+      "organizer_type": "",
+      "organizer_source": "",
+      "organizer_url": "",
+      "sponsors_detected": false,
+      "sponsors_evidence": [],
+      "potential_client_type": [
+        "organizador de eventos"
+      ],
+      "recommended_services": [
+        "transmissao ao vivo",
+        "cobertura audiovisual"
+      ],
+      "commercial_need": "Ampliar o alcance do evento alem do publico presente.",
+      "contact_window": "monitorar",
+      "prospecting_priority": "monitorar",
+      "recommended_contact_window": "Monitorar (evento ainda distante ou sem data)",
+      "contact_reason": "Faltam 355 dias. ampliar o alcance do evento alem do publico presente.",
+      "suggested_outreach": "",
+      "contact_history": [],
+      "notes": "",
+      "contato_status": "",
+      "ultima_contato": "",
+      "prospecting_score": 5.3
     }
   },
-  "atualizado": "2027-01-02T10:04:10.681453-03:00"
+  "atualizado": "2027-01-02T16:57:02.328785-03:00"
 }
