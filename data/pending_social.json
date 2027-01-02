@@ -5911,55 +5911,6 @@
     }
   },
   {
-    "titulo": "Morreu no Hospital Após 14 dias internado, jovem não resiste aos ferimentos e morre na Santa Casa após acidente Vítima sofreu traumatismo cranioencefálico após colisão entre motocicleta e Volkswagen G",
-    "link": "https://www.patrocinioonline.com.br/noticias/apos-14-dias-internado-jovem-nao-resiste-aos-ferimentos-e-morre-na-santa-casa-apos-acidente",
-    "fonte": "Patrocinio Online",
-    "tema": "Local e Cidades",
-    "resumo": "PATROCÍNIO (MG) – O jovem Kauãn Ferreira Cruz, de 20 anos, morreu na Santa Casa de Patrocínio após 14 dias internado em decorrência de um grave acidente envolvendo uma motocicleta e um automóvel Volkswagen Golf, ocorrido no bairro Nações, em Patrocínio.\n\nA colisão aconteceu no dia 18 de dezembro, na Avenida Faria Pereira, no cruzamento com a Rua Chile. Na ocasião, Kauãn conduzia a motocicleta e tinha uma passageira na garupa. LEIA AQUI\n\nSegundo informações divulgadas anteriormente pela Polícia Militar, a condutora do automóvel relatou que, ao realizar uma conversão para acessar a Rua Chile, não percebeu a aproximação da motocicleta, que trafegava pela via preferencial, provocando a colisão.\n\nCom o impacto, Kauãn sofreu ferimentos graves, apresentando confusão mental e rebaixamento do nível de consciência, sintomas compatíveis com traumatismo cranioencefálico (TCE).\n\nA exposicao de marcas durante eventos ganha ainda mais forca quando a transmissao amplia o alcance para alem do publico presente.",
-    "imagem": "/assets/images/social-morreu-no-hospital-aps-14-dias-internado-jovem-no-resiste-ao.jpg",
-    "category": "marketing",
-    "editorial_score": 6,
-    "commercial_score": 8,
-    "instagram_score": 6,
-    "event_related": false,
-    "sports_related": false,
-    "regional": true,
-    "commercial_angle": "visibilidade",
-    "target_customer": [
-      "patrocinadores e marcas"
-    ],
-    "suggested_service": [
-      "transmissao com exposicao de patrocinadores",
-      "conteudo para redes sociais"
-    ],
-    "generate_reel": true,
-    "generate_cta": true,
-    "event_name": "",
-    "event_city": "",
-    "event_date": "",
-    "conteudo_social": {
-      "reel": {
-        "hook": "Todo mundo está comentando. E quem ainda não viu?",
-        "script": "Todo mundo está comentando. E quem ainda não viu? A exposicao de marcas durante eventos ganha ainda mais forca quando a transmissao amplia o alcance para alem do publico presente. Hoje, o evento não precisa terminar no local: a transmissão ao vivo leva a experiência para quem está em casa.",
-        "caption": "Morreu no Hospital Após 14 dias internado, jovem não resiste aos ferimentos e mo\n\nPATROCÍNIO (MG) – O jovem Kauãn Ferreira Cruz, de 20 anos, morreu na Santa Casa de Patrocínio após 14 dias internado em decorrência de um grave acidente envolvendo uma motocicleta e um automóvel Volkswagen Golf, ocorrido no bairro Nações, em Patrocínio.\n\nExposicao de marca que ultrapassa o espaco fisico do evento.\n\n#PortalAoVivo #Noticias #PatosDeMinas #AltoParanai #TrianguloMineiro #MinasGerais #NoticiasRegionais #UltimaHora",
-        "cta": "Exposicao de marca que ultrapassa o espaco fisico do evento."
-      },
-      "stories": [
-        "Morreu no Hospital Após 14 dias internado, jovem não resiste aos ferimentos e mo",
-        "A exposicao de marcas durante eventos ganha ainda mais forca quando a transmissao amplia o alcance para alem do publico presente.",
-        "Exposicao de marca que ultrapassa o espaco fisico do evento."
-      ],
-      "carousel": {
-        "title": "Morreu no Hospital Após 14 dias internado, jovem não resiste aos ferimentos e mo",
-        "slides": [
-          "PATROCÍNIO (MG) – O jovem Kauãn Ferreira Cruz, de 20 anos, morreu na Santa Casa de Patrocínio após 14 dias internado em decorrência de um grave acidente envolvendo uma motocicleta e um automóvel Volkswagen Golf, ocorrido no bairro Nações, em Patrocínio.",
-          "A exposicao de marcas durante eventos ganha ainda mais forca quando a transmissao amplia o alcance para alem do publico presente.",
-          "Exposicao de marca que ultrapassa o espaco fisico do evento."
-        ]
-      }
-    }
-  },
-  {
     "titulo": "Shangri-La Frontier: The Seven Colossi",
     "link": "https://ovicio.com.br/shangri-la-frontier-primeiro-jogo-da-franquia-ganha-poster-oficial/",
     "fonte": "Ovicio",
@@ -6008,6 +5959,7 @@
           "A transmissao esportiva profissional leva cada lance para a torcida de toda a regiao."
         ]
       }
-    }
+    },
+    "_priority_score": 51.0
   }
 ]
